@@ -2,7 +2,7 @@
 Contributors: bplugins, abuhayat, prosanta10, freemius
 Tags: faq block, accordion, faq schema, responsive faq, block
 Tested up to: 7.1
-Stable tag: 2.5.5
+Stable tag: 2.5.6
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -294,9 +294,14 @@ Please report security bugs found in the source code of the Awesome FAQ plugin t
 10. Gutenberg Block Support
 11. Gutenberg Block Settings
 
-== Changelog ==
+== Changelog == 
 
-= 2.5.5 - 2026-11-26 =
+= 2.5.6 - 2026-12-02 =
+* New: Black Friday deal page (free version) - a "Black Friday" item under the Awesome FAQ menu with live sale prices, a countdown and one-click checkout with the coupon applied.
+* Improve: The Black Friday promo banner and the Plugins page link now open the deal page and stay live until December 7, 2026.
+* Improve: The deal page, banner and link hide themselves automatically on Pro sites and after the sale ends.
+
+= 2.5.5 - 2026-11-25 =
 * New: Global Product FAQs (Pro) - write a product FAQ once under Awesome FAQ › All Product FAQs and show it on all WooCommerce products, a category, a tag or selected products.
 * New: Tabbed FAQ block (Pro) - FAQs grouped under tabs, one panel per topic, with one to five columns, three designs and FAQPage schema.
 * New: Interactive FAQ block (Pro) - fourteen interactive FAQ section patterns, available from the block toolbar, the Pattern switch and the Template Library.

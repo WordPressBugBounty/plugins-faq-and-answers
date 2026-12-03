@@ -5,10 +5,8 @@
  * This file handles the promotional / discount link shown under the plugin name
  * in the WordPress "Installed Plugins" list (wp-admin/plugins.php).
  *
- * To update for future campaigns (e.g. BFCM, New Year, Summer Sale):
- * - Change EXPIRATION_DATE (e.g. '2026-12-05 23:59:59')
- * - Change PROMO_URL (campaign landing page)
- * - Change PROMO_TEXT (discount text)
+ * The sale facts (end date, discount, Pro check) come from Deal
+ * (includes/admin/Deal.php), and the link opens the in-admin sale page.
  * - Change PROMO_COLOR (text color)
  * - Set ENABLED to false to turn off anytime
  *
@@ -33,15 +31,6 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoLink' ) ) {
 
 		/** Set to false to disable this promo link anytime */
 		const ENABLED = true;
-
-		/** Expiration date: Link will automatically stop showing after this date & time */
-		const EXPIRATION_DATE = '2026-12-05 23:59:59';
-
-		/** Landing page link with campaign parameters */
-		const PROMO_URL = 'https://bplugins.com/products/faq-and-answers/pricing/?utm_source=admin&utm_medium=plugins&utm_campaign=bfcm2026';
-
-		/** Promotional link text */
-		const PROMO_TEXT = 'Black Friday Sale – Up to 45% OFF!';
 
 		/** Highlight color matching promotional style */
 		const PROMO_COLOR = '#ff7a00';
@@ -82,28 +71,8 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoLink' ) ) {
 				return false;
 			}
 
-			// Hide when Pro is active (Free version only!)
-			if ( function_exists( 'faa_is_premium' ) && faa_is_premium() ) {
-				return false;
-			}
-			if ( defined( 'FAA_PRO_ACTIVE' ) && FAA_PRO_ACTIVE ) {
-				return false;
-			}
-			if ( function_exists( 'is_plugin_active' ) && ( is_plugin_active( 'faq-and-answers-pro/faq-and-answers.php' ) || is_plugin_active( 'faq-and-answers-pro/plugin.php' ) || is_plugin_active( 'faq-and-answers-pro/index.php' ) ) ) {
-				return false;
-			}
-
-			// Expiration check: Automatically stops showing after December 5, 2026
-			if ( ! empty( self::EXPIRATION_DATE ) ) {
-				$expiry_timestamp = strtotime( self::EXPIRATION_DATE );
-				$current_time     = time();
-
-				if ( $expiry_timestamp && $current_time > $expiry_timestamp ) {
-					return false;
-				}
-			}
-
-			return true;
+			// The sale's end date and the Pro check live in Deal.
+			return class_exists( __NAMESPACE__ . '\Deal' ) && Deal::isActive();
 		}
 
 		/**
@@ -113,10 +82,16 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoLink' ) ) {
 		 */
 		private function get_promo_html(): string {
 			return sprintf(
-				'<a href="%1$s" target="_blank" rel="noopener noreferrer" style="color: %2$s; font-weight: bold;">%3$s</a>',
-				esc_url( self::PROMO_URL ),
+				'<a href="%1$s" style="color: %2$s; font-weight: bold;">%3$s</a>',
+				esc_url( Deal::url() ),
 				esc_attr( self::PROMO_COLOR ),
-				esc_html__( 'Black Friday Sale – Up to 45% OFF!', 'faq-and-answers' )
+				esc_html(
+					sprintf(
+						/* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+						__( 'Get Pro Now and Save %s in this BFCM!', 'faq-and-answers' ),
+						Deal::offText()
+					)
+				)
 			);
 		}
 

@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Awesome FAQ
  * Description: Create responsive, customizable FAQ sections with ready-made templates.Perfect for boosting clarity, trust, and user experience on any page. 
- * Version: 2.5.5
+ * Version: 2.5.6
  * Author: bPlugins
  * Author URI: https://bplugins.com 
  * License: GPLv3 or later
@@ -24,7 +24,7 @@ if ( function_exists( 'faa_fs' ) ) {
     ], 'plugin' );
     // On a local install the timestamp busts the cache on every reload, which
     // is what makes editing a stylesheet bearable.
-    define( 'AFAQ_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : (( !empty( $afaq_header['Version'] ) ? $afaq_header['Version'] : '2.5.5' )) ) );
+    define( 'AFAQ_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : (( !empty( $afaq_header['Version'] ) ? $afaq_header['Version'] : '2.5.6' )) ) );
     unset($afaq_header);
     define( 'AFAQ_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'AFAQ_DIR_PATH', plugin_dir_path( __FILE__ ) );
@@ -72,6 +72,8 @@ if ( function_exists( 'faa_fs' ) ) {
     require_once AFAQ_DIR_PATH . 'includes/class_faaPlugin.php';
     new FaaPlugin();
     if ( is_admin() ) {
+        // Black Friday sale page and the sale facts the promotions below read.
+        require_once AFAQ_DIR_PATH . 'includes/admin/Deal.php';
         if ( file_exists( AFAQ_DIR_PATH . 'includes/class-faa-promo-link.php' ) ) {
             require_once AFAQ_DIR_PATH . 'includes/class-faa-promo-link.php';
         }

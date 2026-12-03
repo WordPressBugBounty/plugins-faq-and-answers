@@ -103,7 +103,10 @@ if (!class_exists('FaaPlugin')) {
                 wp_enqueue_script('shortcode-js', AFAQ_DIR_URL . '/build/shortcode.js', [], AFAQ_VERSION, true);
                 wp_enqueue_style('shortcode-css', AFAQ_DIR_URL . '/build/shortcode.css', [], AFAQ_VERSION);
             }
-            if ('faq_cpt_page_faq_Dashboard' === $screen) {
+            // The dashboard bundle also renders the Black Friday sale page.
+            $isDealPage = class_exists('\AwesomeFAQ\Admin\Deal') && 'faq_cpt_page_' . \AwesomeFAQ\Admin\Deal::SLUG === $screen;
+
+            if ('faq_cpt_page_faq_Dashboard' === $screen || $isDealPage) {
                 $asset = include AFAQ_DIR_PATH . 'build/admin-dashboard.asset.php';
                 wp_enqueue_script('vgb-admin-script', AFAQ_DIR_URL . 'build/admin-dashboard.js', array_merge($asset['dependencies'], ['wp-util']), AFAQ_VERSION, true);
                 wp_enqueue_style('vgb-admin-style', AFAQ_DIR_URL . '/build/admin-dashboard.css', false, AFAQ_VERSION);

@@ -8,10 +8,8 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoBanner' ) ) {
 
     class FAA_PromoBanner {
         const DISMISSED_KEY   = 'faa_promo_banner_dismissed_permanent';
-        const EXPIRATION_DATE = '2026-12-05 23:59:59';
 
-        /** Target landing URL */
-        const COUPON_URL      = 'https://bplugins.com/products/faq-and-answers/pricing/?utm_source=admin&utm_medium=dashboard&utm_campaign=bfcm2026';
+        // The sale's end date, discount and target page come from Deal (includes/admin/Deal.php).
 
         public function __construct() {
             add_action( 'admin_notices',                     [ $this, 'render' ] );
@@ -84,15 +82,6 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoBanner' ) ) {
         }
 
         /**
-         * Check if current date is past December 5, 2026
-         */
-        private function is_expired(): bool {
-            $expiry_timestamp = strtotime( self::EXPIRATION_DATE );
-            $current_time     = time();
-            return ( $current_time > $expiry_timestamp );
-        }
-
-        /**
          * Check if current user has permanently dismissed the banner
          */
         private function is_dismissed(): bool {
@@ -108,24 +97,13 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoBanner' ) ) {
                 return true;
             }
 
-            // 2. Automatically remove after Dec 5, 2026
-            if ( $this->is_expired() ) {
+            // 2. Sale over, or the site is on Pro (end date and Pro check live in Deal)
+            if ( ! class_exists( __NAMESPACE__ . '\Deal' ) || ! Deal::isActive() ) {
                 return true;
             }
 
             // 3. Never display again once dismissed by the user
             if ( $this->is_dismissed() ) {
-                return true;
-            }
-
-            // 4. Hide when Pro version is active (Free version only!)
-            if ( function_exists( 'faa_is_premium' ) && faa_is_premium() ) {
-                return true;
-            }
-            if ( defined( 'FAA_PRO_ACTIVE' ) && FAA_PRO_ACTIVE ) {
-                return true;
-            }
-            if ( function_exists( 'is_plugin_active' ) && ( is_plugin_active( 'faq-and-answers-pro/faq-and-answers.php' ) || is_plugin_active( 'faq-and-answers-pro/plugin.php' ) || is_plugin_active( 'faq-and-answers-pro/index.php' ) ) ) {
                 return true;
             }
 
@@ -384,7 +362,7 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoBanner' ) ) {
         public function render(): void {
             if ( $this->should_skip() ) { return; }
 
-            $coupon_url = esc_url( self::COUPON_URL );
+            $coupon_url = esc_url( Deal::url() );
             $icon_url   = esc_url( AFAQ_DIR_URL . 'assets/images/promo-icon.svg' );
             ?>
             <div id="faa-promo-banner" class="notice faa-promo-notice">
@@ -399,7 +377,15 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoBanner' ) ) {
                 <div class="faa-content-zone">
                     <div class="faa-text-stack">
                         <div class="faa-headline">
-                            <span><?php esc_html_e( 'Awesome FAQ Biggest Black Friday Sale is Live – Up to 45% OFF!', 'faq-and-answers' ); ?></span>
+                            <span><?php
+                                echo esc_html(
+                                    sprintf(
+                                        /* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+                                        __( 'Awesome FAQ Biggest Black Friday Sale is Live – Save %s!', 'faq-and-answers' ),
+                                        Deal::offText()
+                                    )
+                                );
+                            ?></span>
                         </div>
                         <div class="faa-subheadline">
                             <span><?php esc_html_e( 'Upgrade to Awesome FAQ Pro at an exclusive Black Friday price! Unlock AI-powered FAQ generation, WooCommerce product FAQs and advanced analytics!', 'faq-and-answers' ); ?></span>
@@ -413,7 +399,7 @@ if ( ! class_exists( __NAMESPACE__ . '\FAA_PromoBanner' ) ) {
                     </div>
 
                     <!-- CTA Button -->
-                    <a href="<?php echo esc_url( $coupon_url ); ?>" target="_blank" rel="noopener noreferrer" class="faa-btn-cta">
+                    <a href="<?php echo esc_url( $coupon_url ); ?>" class="faa-btn-cta">
                         <?php esc_html_e( 'Unlock PRO Features →', 'faq-and-answers' ); ?>
                     </a>
                 </div>
