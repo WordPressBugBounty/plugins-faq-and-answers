@@ -2,40 +2,17 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "faa/faq-and-answers",
-  "version": "2.5.6",
+  "version": "2.5.12",
   "title": "Awesome FAQ",
   "icon": "feedback",
   "category": "awesome-faq",
-  "description": "Create responsive, customizable FAQ sections with ready-made templates. Enhance trust with automatic FAQPage JSON-LD schema for SEO and Google rich results.",
+  "description": "Create responsive, customizable FAQ sections with ready-made templates, using a Gutenberg block or a shortcode.",
   "keywords": [
-    "FAQ And Answers",
     "faq",
-    "Simple FAQ Plugin",
-    "Responsive Accordion Toggle",
-    "SEO Friendly FAQ Schema",
-    "Awesome FAQ",
-    "gutenberg block",
-    "simple faq",
-    "faq schema",
+    "questions",
+    "answers",
     "accordion",
-    "toggle",
-    "block",
-    "WordPress FAQ Block",
-    "expand-collapse",
-    "JSON-LD Schema Support",
-    "custom-block",
-    "ai-ask-block",
-    "nested-faq-block",
-    "bento-faq-block",
-    "responsive-faq",
-    "easy-to-use",
-    "rich snippet",
-    "ai faqs",
-    "ai faqs block",
-    "ai generated faq",
-    "woocommerce faq tabs",
-    "woocommerce ai faqs generated",
-    "faq plugin for woocommerce"
+    "toggle"
   ],
   "textdomain": "faq-and-answers",
   "attributes": {
@@ -45,6 +22,11 @@
     },
     "align": {
       "type": "string",
+      "enum": [
+        "",
+        "wide",
+        "full"
+      ],
       "default": "wide"
     },
     "activeItem": {
@@ -54,10 +36,6 @@
     "enableFaqSchema": {
       "type": "boolean",
       "default": true
-    },
-    "maxFaqItems": {
-      "type": "number",
-      "default": 4
     },
     "theme": {
       "type": "string",
@@ -72,8 +50,6 @@
       "default": {
         "displayHeader": true,
         "displayContent": true,
-        "displaySearchBar": true,
-        "displayCategory": true,
         "displayHeadingTitle": true,
         "displayHeadingDescription": true,
         "displayFaqTitle": true
@@ -93,57 +69,57 @@
           "categories": "General",
           "question": "What services do you offer?",
           "answer": "We offer a comprehensive range of services including web development, cloud solutions, digital marketing, and technical support. Our team of experts is dedicated to providing high-quality solutions tailored to your specific needs.",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+          "image": "faq-sample-1.webp"
         },
         {
           "categories": "General",
           "question": "How can I contact customer support?",
           "answer": "You can reach our customer support team through multiple channels: email at support@example.com, phone at +1 (555) 123-4567, or through our live chat feature available 24/7 on our website.",
-          "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+          "image": "faq-sample-2.webp"
         },
         {
           "categories": "Account",
           "question": "How do I create an account?",
           "answer": "Creating an account is simple! Click the Sign Up button in the top right corner, fill in your details, verify your email address, and you're ready to go. The entire process takes less than 2 minutes..",
-          "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+          "image": "faq-sample-3.webp"
         },
         {
           "categories": "Account",
           "question": "How can I reset my password?",
           "answer": "To reset your password, click on the Forgot Password link on the login page. Enter your email address, and we'll send you a password reset link. Follow the instructions in the email to create a new password.",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+          "image": "faq-sample-1.webp"
         },
         {
           "categories": "Billing",
           "question": "What payment methods do you accept?",
           "answer": "We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers. For enterprise customers, we also offer custom payment terms and invoicing options.",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+          "image": "faq-sample-4.webp"
         },
         {
           "categories": "Billing",
           "question": "How do I update my billing information?",
           "answer": "You can update your billing information by logging into your account, navigating to the Billing section, and clicking on Update Payment Method. Here you can add, remove, or modify your payment details..",
-          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+          "image": "faq-sample-1.webp"
         },
         {
           "categories": "Technical",
           "question": "What are your system requirements?",
           "answer": "Our platform is designed to work on all modern browsers (Chrome, Firefox, Safari, Edge) and devices. We recommend using the latest version of your preferred browser for the best experience.",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+          "image": "faq-sample-4.webp"
         },
         {
           "categories": "Technical",
           "question": "How do I integrate your API?",
           "answer": "We provide comprehensive API documentation and SDKs for various programming languages. You can find detailed integration guides, code examples, and API references in our Developer Portal.",
-          "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+          "image": "faq-sample-4.webp"
         }
       ]
     },
     "faqIcon": {
       "type": "object",
       "default": {
-        "open": "<svg stroke='currentColor' fill='currentColor' strokeWidth={0} viewBox='0 0 512 512' height='1em' width='1em'><path d='M368.5 240h-225c-8.8 0-16 7.2-16 16 0 4.4 1.8 8.4 4.7 11.3 2.9 2.9 6.9 4.7 11.3 4.7h225c8.8 0 16-7.2 16-16s-7.2-16-16-16z' /></svg>",
-        "close": "<svg stroke='currentColor' fill='currentColor' strokeWidth={0} viewBox='0 0 512 512' height='1em' width='1em' ><path d='M368.5 240H272v-96.5c0-8.8-7.2-16-16-16s-16 7.2-16 16V240h-96.5c-8.8 0-16 7.2-16 16 0 4.4 1.8 8.4 4.7 11.3 2.9 2.9 6.9 4.7 11.3 4.7H240v96.5c0 4.4 1.8 8.4 4.7 11.3 2.9 2.9 6.9 4.7 11.3 4.7 8.8 0 16-7.2 16-16V272h96.5c8.8 0 16-7.2 16-16s-7.2-16-16-16z' /></svg>"
+        "open": "<svg stroke='currentColor' fill='currentColor' stroke-width='0' viewBox='0 0 512 512' height='1em' width='1em'><path d='M368.5 240h-225c-8.8 0-16 7.2-16 16 0 4.4 1.8 8.4 4.7 11.3 2.9 2.9 6.9 4.7 11.3 4.7h225c8.8 0 16-7.2 16-16s-7.2-16-16-16z' /></svg>",
+        "close": "<svg stroke='currentColor' fill='currentColor' stroke-width='0' viewBox='0 0 512 512' height='1em' width='1em' ><path d='M368.5 240H272v-96.5c0-8.8-7.2-16-16-16s-16 7.2-16 16V240h-96.5c-8.8 0-16 7.2-16 16 0 4.4 1.8 8.4 4.7 11.3 2.9 2.9 6.9 4.7 11.3 4.7H240v96.5c0 4.4 1.8 8.4 4.7 11.3 2.9 2.9 6.9 4.7 11.3 4.7 8.8 0 16-7.2 16-16V272h96.5c8.8 0 16-7.2 16-16s-7.2-16-16-16z' /></svg>"
       }
     },
     "Styles": {

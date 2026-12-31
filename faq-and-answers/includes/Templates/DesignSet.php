@@ -7,16 +7,14 @@
  * spacing to go with it — so dropping one in gives a section that is already
  * designed rather than one that needs designing.
  *
- * Every template here is free, and stays free because of what it is made of:
- * BuiltIn::access() reads the content back, and the only theme values used are
- * the seven that ship without a licence. Which is also why the colours are set
- * the way they are — see the note on the Styles object below.
+ * Uses only the seven themes in this plugin. That is also why the colours are
+ * set the way they are — see the note on the Styles object below.
  *
  * Two things are worth knowing before changing any of these.
  *
  * The first is that `Styles.container` is not the container. Style.js points it
- * at `.faa-section-main`, and that element exists in exactly one theme — the
- * premium Hero Category theme. On every free theme the visible background comes
+ * at `.faa-section-main`, and none of the themes this plugin ships has that
+ * element. The visible background comes
  * from three places instead: the question row, the answer panel, and the core
  * group these templates are wrapped in. So a design here paints the rows and
  * lets Parts::section() paint what is behind them.
@@ -149,7 +147,6 @@ class DesignSet {
 							'theme'       => 'themeThree',
 							'faqData'     => $faqs,
 							'faqIcon'     => Parts::icons('minus-plus'),
-							'maxFaqItems' => count($faqs),
 							'Styles'      => $styles,
 						]
 					),
@@ -257,7 +254,6 @@ class DesignSet {
 					'theme'       => 'default',
 					'faqData'     => $faqs,
 					'faqIcon'     => Parts::icons('minus-plus'),
-					'maxFaqItems' => count($faqs),
 					'Styles'      => $styles,
 				]
 			),
@@ -378,7 +374,6 @@ class DesignSet {
 					'theme'       => 'themeOne',
 					'faqData'     => $faqs,
 					'faqIcon'     => Parts::icons('chevron'),
-					'maxFaqItems' => count($faqs),
 					'Styles'      => $styles,
 				]
 			);
@@ -514,7 +509,6 @@ class DesignSet {
 							'theme'       => 'themeFour',
 							'faqData'     => $faqs,
 							'faqIcon'     => Parts::icons('minus-plus'),
-							'maxFaqItems' => count($faqs),
 							'Styles'      => $styles,
 						]
 					),
@@ -623,7 +617,6 @@ class DesignSet {
 							'theme'       => 'themeOne',
 							'faqData'     => $faqs,
 							'faqIcon'     => Parts::icons('cross-check'),
-							'maxFaqItems' => count($faqs),
 							'Styles'      => $styles,
 						]
 					),
@@ -734,7 +727,6 @@ class DesignSet {
 				'theme'       => 'themeOne',
 				'faqData'     => $faqs,
 				'faqIcon'     => Parts::icons('minus-plus'),
-				'maxFaqItems' => count($faqs),
 				'Styles'      => $styles,
 			]
 		);

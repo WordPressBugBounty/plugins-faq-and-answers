@@ -37,25 +37,6 @@ class Parts {
 	}
 
 	/**
-	 * One block with content inside it.
-	 *
-	 * Needed for the blocks that keep their questions as child blocks rather
-	 * than in an attribute — Nested FAQ moved to real inner blocks, and a
-	 * template that puts its questions in the old `faqs` attribute renders on
-	 * the front end but opens empty in the editor.
-	 *
-	 * @param string $name
-	 * @param array  $attrs
-	 * @param string $inner Already-serialised inner blocks.
-	 * @return string
-	 */
-	public static function wrap($name, array $attrs, $inner) {
-		$json = $attrs ? ' ' . wp_json_encode($attrs) . ' ' : ' ';
-
-		return '<!-- wp:' . $name . $json . '-->' . $inner . '<!-- /wp:' . $name . ' -->';
-	}
-
-	/**
 	 * A tinted section around a template.
 	 *
 	 * This is what gives each template a look of its own without touching the
@@ -90,37 +71,6 @@ class Parts {
 	 * template used to arrive at None width. Nested groups (cards, banners,
 	 * side boxes) keep using section() so they stay inside their parent.
 	 */
-	/**
-	 * A white rounded card holding one picture, as real blocks.
-	 *
-	 * The banners used to put a raw <img> straight inside a core/group with
-	 * inline padding the group never saves, so the editor could not rebuild the
-	 * markup and flagged the group as invalid. Here the padding is a block
-	 * attribute and the picture is a core/image block, so it validates.
-	 *
-	 * @param string $file Picture in assets/images/image-faq/.
-	 * @param string $alt  Alt text.
-	 * @return string
-	 */
-	public static function image_card($file, $alt) {
-		$attrs = [
-			'style'  => [
-				'border'  => ['radius' => '18px'],
-				'color'   => ['background' => '#ffffff'],
-				'spacing' => ['padding' => ['top' => '20px', 'right' => '20px', 'bottom' => '20px', 'left' => '20px']],
-			],
-			'layout' => ['type' => 'constrained'],
-		];
-
-		return '<!-- wp:group ' . wp_json_encode($attrs) . ' -->'
-			. '<div class="wp-block-group has-background" style="border-radius:18px;background-color:#ffffff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px">'
-			. '<!-- wp:image {"sizeSlug":"large","style":{"border":{"radius":"10px"}}} -->'
-			. '<figure class="wp-block-image size-large has-custom-border"><img src="' . esc_url(self::asset($file)) . '" alt="' . esc_attr($alt) . '" style="border-radius:10px"/></figure>'
-			. '<!-- /wp:image -->'
-			. '</div>'
-			. '<!-- /wp:group -->';
-	}
-
 	public static function section_wide($inner, $background = '', $radius = '18px', $align = 'wide') {
 		return self::section($inner, $background, $radius, $align);
 	}
@@ -433,68 +383,6 @@ class Parts {
 		];
 	}
 
-	/**
-	 * One question of a Nested FAQ, as the FAQ Item child block it really is.
-	 *
-	 * @param string $question
-	 * @param string $answer
-	 * @param int    $depth    0 for a top-level question.
-	 * @param array  $children Already-serialised child FAQ Items.
-	 * @param bool   $open
-	 * @return string
-	 */
-	public static function faq_item($question, $answer, $depth = 0, array $children = [], $open = false) {
-		$attrs = ['question' => $question, 'depth' => (int) $depth];
-
-		if ($open) {
-			$attrs['openByDefault'] = true;
-		}
-
-		return self::wrap('faa/faq-item', $attrs, self::text($answer) . implode('', $children));
-	}
-
-	/**
-	 * One panel of an Image FAQ block.
-	 *
-	 * @param string $file        Filename in assets/images/image-faq/.
-	 * @param string $alt
-	 * @param string $title
-	 * @param string $description
-	 * @param string $button
-	 * @return array
-	 */
-	public static function panel($file, $alt, $title, $description, $button = '') {
-		return [
-			'image'       => ['id' => 0, 'url' => self::asset($file), 'alt' => $alt],
-			'title'       => $title,
-			'description' => $description,
-			'buttonText'  => '' !== $button ? $button : __('Read More', 'faq-and-answers'),
-			'buttonUrl'   => '#',
-			'newTab'      => false,
-		];
-	}
-
-	/**
-	 * One card of a Bento FAQ block.
-	 *
-	 * @param string $emoji
-	 * @param string $question
-	 * @param string $answer
-	 * @param string $size  normal|wide|large
-	 * @param string $badge
-	 * @return array
-	 */
-	public static function card($emoji, $question, $answer, $size = 'normal', $badge = '') {
-		return [
-			'icon'     => '',
-			'emoji'    => $emoji,
-			'question' => $question,
-			'answer'   => '<p>' . esc_html($answer) . '</p>',
-			'size'     => $size,
-			'badge'    => $badge,
-		];
-	}
-
 	/* ------------------------------------------- the FAQ block's own style */
 
 	/**
@@ -603,9 +491,8 @@ class Parts {
 	 *
 	 * The Template Library hands the imported markup through
 	 * `.replaceAll('\"', '"')` before parsing it (bpl-tools, Templates.js). That
-	 * exists to undo the extra layer of escaping the remote template server puts
-	 * on its content, and it is right for remote templates. The built-ins are
-	 * not double encoded, so on them it is pure damage: a double quote inside an
+	 * undoes an extra layer of escaping, which these templates do not have, so on
+	 * them it is pure damage: a double quote inside an
 	 * SVG becomes `\"` when the attributes are JSON encoded, the replace strips
 	 * the backslash, and the attribute payload stops being valid JSON. The
 	 * editor's parser then reports no attributes at all and the block falls back
@@ -656,7 +543,7 @@ class Parts {
 	 * @return string
 	 */
 	public static function asset($file) {
-		return AFAQ_DIR_URL . 'assets/images/image-faq/' . $file;
+		return AFAQ_DIR_URL . 'assets/images/samples/' . $file;
 	}
 
 	/**

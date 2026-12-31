@@ -1,1 +1,4 @@
-<?php return array('dependencies' => array('react', 'react-dom', 'wp-api-fetch', 'wp-components', 'wp-data', 'wp-i18n'), 'version' => 'e53c96163a69d2f85ee5');
+<?php
+if ( ! defined( 'ABSPATH' ) ) { exit; }
+
+return array('dependencies' => array('react', 'react-dom', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n'), 'version' => '361ce67af6b4b869ad3d');

@@ -2,31 +2,20 @@
 /**
  * The templates that ship with the plugin.
  *
- * Fifty-five ready-made sections across fifteen categories, defined here
- * rather than fetched, so the library has something in it on a fresh install,
- * offline, and on a staging site with no route to the template server.
+ * Ready-made sections defined here rather than fetched, so the library has
+ * something in it on a fresh install and offline.
  *
- * Six sets. CoreSet holds the FAQ patterns every site needs — a help centre,
- * a topic switcher, troubleshooting, a glossary, steps, a checklist, a
- * timeline, a comparison, a decision tree, a grid. ShowcaseSet holds one per
- * industry, for the pages a site sells with rather than supports with. ProSet
- * holds the two-column arrangements and the blocks that need a licence.
- * SectorSet gives each industry a second, deeper template for the questions
- * that follow the pitch, and DetailSet holds the pages written after launch —
- * status, security, procurement, migration, accessibility. DesignSet holds
- * the finished looks — six sections that arrive with a palette, an icon pair
- * and their spacing already decided, rather than with the colours left to the
- * site.
+ * Five sets. CoreSet holds the FAQ patterns every site needs — a help centre,
+ * troubleshooting, steps, a checklist, a timeline. ShowcaseSet and SectorSet
+ * hold industry pages. DesignSet holds the finished looks — sections that
+ * arrive with a palette, an icon pair and their spacing already decided.
+ * LayoutSet holds page layouts built around the FAQ block.
  *
- * What a template is made of decides whether it needs a licence: access() reads
- * that back out of the content, so a template cannot promise an install
- * something it cannot render. A set may additionally declare
- * `'access' => 'pro'` to gate a template built entirely on free parts, which
- * only ever withholds and never over-promises.
+ * Every template here is built from the blocks and themes this plugin ships,
+ * and every one of them can be imported.
  *
- * Everything returned matches the shape the remote template API uses, because
- * the library UI reads both through the same code path and must not care which
- * one a template came from.
+ * Everything returned has the shape the shared Template Library of bpl-tools
+ * reads.
  *
  * @package Awesome_FAQ
  */
@@ -40,20 +29,15 @@ if (!defined('ABSPATH')) {
 require_once AFAQ_DIR_PATH . 'includes/Templates/Parts.php';
 require_once AFAQ_DIR_PATH . 'includes/Templates/CoreSet.php';
 require_once AFAQ_DIR_PATH . 'includes/Templates/ShowcaseSet.php';
-require_once AFAQ_DIR_PATH . 'includes/Templates/ProSet.php';
 require_once AFAQ_DIR_PATH . 'includes/Templates/SectorSet.php';
-require_once AFAQ_DIR_PATH . 'includes/Templates/DetailSet.php';
 require_once AFAQ_DIR_PATH . 'includes/Templates/DesignSet.php';
-require_once AFAQ_DIR_PATH . 'includes/Templates/PatternSet.php';
-require_once AFAQ_DIR_PATH . 'includes/Templates/TabbedSet.php';
 require_once AFAQ_DIR_PATH . 'includes/Templates/LayoutSet.php';
-require_once AFAQ_DIR_PATH . 'includes/Templates/AskAiSet.php';
 
 class BuiltIn {
 
 	/**
-	 * IDs start high so they cannot collide with a template coming back from
-	 * the remote server, which is what lets favourites store both in one list.
+	 * IDs start high so they cannot collide with an online template of an older
+	 * version that a user still has among their favourites.
 	 */
 	const ID_BASE = 900000;
 
@@ -67,14 +51,20 @@ class BuiltIn {
 	const DEMO_BASE = 'https://demo.bplugins.com/demo/faq-and-answers-';
 
 	/**
-	 * The blocks that only register for premium users.
+	 * Templates the demo site has no page for yet, by slug.
 	 *
-	 * Kept in step with $premium_blocks in faq-and-answers-block.php, which is
-	 * the list that actually decides what gets registered. A template built on
-	 * any of these has to be marked pro, or a free install offers an import
-	 * that produces an invalid block.
+	 * Without this their Live Preview link would open a 404. Take a slug out
+	 * once its page is published.
 	 */
-	const PRO_BLOCKS = [
+	const WITHOUT_DEMO = ['answer-card-grid', 'real-estate-zones'];
+
+	/**
+	 * Blocks that are not part of this plugin.
+	 *
+	 * A template built on any of these could not be imported here (the block
+	 * is not registered), so is_available() keeps it out of the library.
+	 */
+	const UNAVAILABLE_BLOCKS = [
 		'faa/ask-ai',
 		'faa/bento-faq',
 		'faa/nested-faq',
@@ -89,13 +79,9 @@ class BuiltIn {
 	];
 
 	/**
-	 * The Awesome FAQ themes that are premium.
-	 *
-	 * From the isPro flags in src/utils/options.js. The block itself is free, so
-	 * without this a template would look free and then import as a layout the
-	 * install cannot render.
+	 * Awesome FAQ themes that are not part of this plugin (see ThemeSwitch.js).
 	 */
-	const PRO_THEMES = [
+	const UNAVAILABLE_THEMES = [
 		'themeFive',
 		'themeSeven',
 		'themeEight',
@@ -170,56 +156,60 @@ class BuiltIn {
 	}
 
 	/**
-	 * Whether a template needs a licence.
+	 * Whether a template can be used on this install.
 	 *
-	 * Two things decide this, and they are not symmetrical.
+	 * Every template in the sets is built from blocks and themes this plugin
+	 * ships, so this only ever answers yes today. It stays as a guard: a
+	 * template built on a block or a theme that is not part of this plugin
+	 * would import as an invalid block, so it is left out of the library
+	 * rather than offered.
 	 *
-	 * What the template is made of is read out of the content, and that answer
-	 * can only ever raise the bar. A hand-written 'free' next to a template
-	 * built on Bento FAQ is a promise the plugin cannot keep: the import
-	 * succeeds, the block is not registered, and the author gets an invalid
-	 * block where their FAQ should be. So content built on premium parts is pro
-	 * whatever the set says, and no declaration can talk it back down.
-	 *
-	 * A set may still declare `'access' => 'pro'` on a template made entirely of
-	 * free parts. That direction is safe — it gates a template that would have
-	 * rendered perfectly well, which is a commercial decision rather than a
-	 * technical one, and the worst it can do is withhold something. It is the
-	 * only way to put a template behind a licence without rebuilding it on
-	 * blocks it does not need.
-	 *
-	 * Anything other than the exact string 'pro' is ignored, so a typo reads as
-	 * no declaration at all rather than as a claim of being free.
-	 *
-	 * @param string $content  Serialised block markup.
-	 * @param string $declared Optional 'pro' to gate a template built on free parts.
-	 * @return string free|pro
+	 * @param string $content Serialised block markup.
+	 * @return bool
 	 */
-	public static function access($content, $declared = '') {
-		if ('pro' === $declared) {
-			return 'pro';
-		}
-
-		foreach (self::PRO_BLOCKS as $block) {
+	private static function is_available($content) {
+		foreach (self::UNAVAILABLE_BLOCKS as $block) {
 			if (false !== strpos($content, 'wp:' . $block . ' ')) {
-				return 'pro';
+				return false;
 			}
 		}
 
-		foreach (self::PRO_THEMES as $theme) {
+		foreach (self::UNAVAILABLE_THEMES as $theme) {
 			if (false !== strpos($content, '"theme":"' . $theme . '"')) {
-				return 'pro';
+				return false;
 			}
 		}
 
-		return 'free';
+		return true;
+	}
+
+	/**
+	 * A template's ID, taken from its slug.
+	 *
+	 * Derived from the slug rather than from the template's position in the
+	 * list, so adding or removing a template never moves the ID of another one
+	 * — favourites are stored by ID.
+	 *
+	 * @param string $slug  The template's slug.
+	 * @param array  $taken IDs already handed out in this pass.
+	 * @return int
+	 */
+	private static function id_for($slug, array $taken) {
+		$id = self::ID_BASE + 100 + (int) (sprintf('%u', crc32($slug)) % 89000);
+
+		// Two slugs landing on the same number is unlikely; step past it if so.
+		while (isset($taken[$id])) {
+			$id++;
+		}
+
+		return $id;
 	}
 
 	/**
 	 * Every built-in template, in the shape the library expects.
 	 *
 	 * The sets describe themselves with `groups`, `thumbnail` and `content`;
-	 * the ID, the thumbnail URL and the free/pro tag are added here so no
+	 * the ID, the thumbnail URL and the category tag are added here so no
 	 * template has to remember to do it.
 	 *
 	 * @return array
@@ -228,31 +218,29 @@ class BuiltIn {
 		$defined = array_merge(
 			CoreSet::all(),
 			ShowcaseSet::all(),
-			ProSet::all(),
 			SectorSet::all(),
-			DetailSet::all(),
 			DesignSet::all(),
-			PatternSet::all(),
-			TabbedSet::all(),
-			// Appended last: IDs follow list position and favourites store IDs.
-			LayoutSet::all(),
-			// Ask AI design themes — after LayoutSet so earlier IDs stay put.
-			AskAiSet::all()
+			LayoutSet::all()
 		);
 		$out     = [];
-		$index   = 0;
+		$taken   = [];
 
 		foreach ($defined as $template) {
-			$index++;
+			$content = $template['content'];
 
-			$content  = $template['content'];
-			$declared = isset($template['access']) ? $template['access'] : '';
+			if (!self::is_available($content)) {
+				continue;
+			}
+
+			$slug         = isset($template['slug']) ? $template['slug'] : sanitize_title($template['title']);
+			$id           = self::id_for($slug, $taken);
+			$taken[$id]   = true;
 
 			$out[] = [
-				'ID'               => self::ID_BASE + 100 + $index,
+				'ID'               => $id,
 				'title'            => $template['title'],
 				'type'             => 'patterns',
-				'category'         => array_merge($template['groups'], [self::access($content, $declared)]),
+				'category'         => $template['groups'],
 				'keywords'         => $template['keywords'],
 				'thumbnail'        => Parts::thumb($template['thumbnail']),
 				'preview_url'      => self::preview($template),
@@ -261,6 +249,22 @@ class BuiltIn {
 		}
 
 		return $out;
+	}
+
+	/**
+	 * One built-in template, by its ID.
+	 *
+	 * @param int $id Template ID.
+	 * @return array|null Null when there is no such template.
+	 */
+	public static function find($id) {
+		foreach (self::templates() as $template) {
+			if ($template['ID'] === $id) {
+				return $template;
+			}
+		}
+
+		return null;
 	}
 
 	/**
@@ -278,12 +282,12 @@ class BuiltIn {
 	 * the URL on a localised install.
 	 *
 	 * @param array $template One entry as a set defines it.
-	 * @return string Absolute URL.
+	 * @return string Absolute URL, or '' when there is no page: the library then shows no link.
 	 */
 	private static function preview($template) {
 		$slug = isset($template['slug']) ? $template['slug'] : sanitize_title($template['title']);
 
-		return self::DEMO_BASE . $slug . '/';
+		return in_array($slug, self::WITHOUT_DEMO, true) ? '' : self::DEMO_BASE . $slug . '/';
 	}
 
 	/* ----------------------------------------------------------- queries */
@@ -292,7 +296,7 @@ class BuiltIn {
 	 * The built-in templates a request asks for.
 	 *
 	 * @param string $type     patterns|pages — built-ins are all patterns.
-	 * @param string $category A category slug, "all", "free" or "pro".
+	 * @param string $category A category slug, or "all".
 	 * @param string $search   Free text matched against title and keywords.
 	 * @return array
 	 */
@@ -302,54 +306,53 @@ class BuiltIn {
 		}
 
 		$category = strtolower(trim((string) $category));
-		$search   = strtolower(trim((string) $search));
+		// The search box sends "real estate" as "real,estate": every word has to be found.
+		$words    = preg_split('/[\s,]+/', strtolower((string) $search), -1, PREG_SPLIT_NO_EMPTY);
+		$words    = is_array($words) ? $words : [];
 
 		return array_values(
 			array_filter(
 				self::templates(),
-				static function ($template) use ($category, $search) {
+				static function ($template) use ($category, $words) {
 					if ('' !== $category && 'all' !== $category && !in_array($category, $template['category'], true)) {
 						return false;
 					}
 
-					if ('' === $search) {
-						return true;
-					}
-
 					$haystack = strtolower($template['title'] . ' ' . implode(' ', $template['keywords']));
 
-					return false !== strpos($haystack, $search);
+					foreach ($words as $word) {
+						if (false === strpos($haystack, $word)) {
+							return false;
+						}
+					}
+
+					return true;
 				}
 			)
 		);
 	}
 
 	/**
-	 * Free and pro totals, overall and per category, in the shape the counts
-	 * endpoint returns.
+	 * How many built-in templates there are, overall and per category, in the
+	 * shape the counts endpoint returns: { all, categories: { slug: { total } } }.
+	 *
+	 * Every built-in template can be imported, so there is one total, not a
+	 * split by plan.
 	 *
 	 * @return array
 	 */
 	public static function counts() {
-		$counts = ['all' => 0, 'free' => 0, 'pro' => 0, 'categories' => []];
+		$counts = ['all' => 0, 'categories' => []];
 
 		foreach (self::templates() as $template) {
-			$is_pro = in_array('pro', $template['category'], true);
-
 			$counts['all']++;
-			$counts[$is_pro ? 'pro' : 'free']++;
 
 			foreach ($template['category'] as $slug) {
-				if ('free' === $slug || 'pro' === $slug) {
-					continue;
-				}
-
 				if (!isset($counts['categories'][$slug])) {
-					$counts['categories'][$slug] = ['total' => 0, 'free' => 0, 'pro' => 0];
+					$counts['categories'][$slug] = ['total' => 0];
 				}
 
 				$counts['categories'][$slug]['total']++;
-				$counts['categories'][$slug][$is_pro ? 'pro' : 'free']++;
 			}
 		}
 

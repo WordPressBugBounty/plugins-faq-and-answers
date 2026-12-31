@@ -1,186 +1,49 @@
 === Awesome FAQ – answer questions before customers ask ===
-Contributors: bplugins, abuhayat, prosanta10, freemius
+Contributors: bplugins, abuhayat, prosanta10
 Tags: faq block, accordion, faq schema, responsive faq, block
-Tested up to: 7.1
-Stable tag: 2.5.6
+Tested up to: 7.2
+Stable tag: 2.5.12
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Build responsive FAQ sections with accordion themes, FAQ schema for SEO rich results, Gutenberg block and shortcode support – no coding needed.
+Build responsive FAQ sections with accordion themes, FAQ Patterns, Gutenberg block and shortcode support – no coding needed.
  
-== Description ==
+== Description == 
 
-**Answer your visitors' questions before they hit the contact form – beautiful, SEO-ready FAQ sections in minutes, no code required.**
+**Answer your visitors' questions before they hit the contact form – FAQ sections with built-in FAQ schema, no code required.**
 
 [**Awesome FAQ**](https://bplugins.com/products/faq-and-answers/) | [**Pricing**](https://bplugins.com/products/faq-and-answers/pricing/) | [**Support**](https://bplugins.com/support/) | [**Live Demos**](https://demo.bplugins.com/demo/all-demos-in-one-place/)
 
 **Awesome FAQ** makes it easy to create responsive FAQ sections using Gutenberg blocks and shortcodes. Choose from ready-made themes, organize questions and answers, and display helpful information across your website without writing code.
 
 Whether you run a business website, blog, WooCommerce store, SaaS product, agency, or documentation site, Awesome FAQ helps you build organized FAQ sections that make information easier to find.
-
-https://www.youtube.com/watch?v=d7ZqxArtfGg
-
-### Why Awesome FAQ?
-
-**Awesome FAQ** is a lightweight, user-friendly WordPress plugin that lets you create beautiful and responsive FAQ sections using **Gutenberg Blocks** or **shortcodes**. It's perfect for bloggers, business owners, online shops, portfolios, and anyone who needs a simple and elegant way to display frequently asked questions.
-
-FAQ Schema (JSON-LD) is built right in. With one click, your FAQs are marked up with Google-recommended structured data – increasing the chances of rich results and "People Also Ask" snippets in search engines. No extra SEO plugin needed. An analytics dashboard also shows which questions get the most views, clicks, and engagement, so you can continuously improve your content.
-
-The Pro version goes further with an AI-powered FAQ generator: draft product FAQs for WooCommerce using OpenAI (GPT-4o), Anthropic (Claude Sonnet), or the native WordPress 7.0 Connectors API, and generate Q&A content with custom layout prompts right inside the Block Editor.
+ 
 
 ### Free Features
 Get started with the essential tools for creating WordPress FAQ sections.
 
-- **7 Modern FAQ Themes:** Clean, professional accordion designs, free forever.
-- **Fully Responsive:** Looks great on all devices out of the box.
-- **Two Column & Horizontal FAQ:** Flexible layout choices beyond the standard accordion.
+- **7 FAQ Themes:** Accordion designs included in the free plugin.
+- **Responsive:** Adapts to phone, tablet and desktop screens.
+- **Multi-Column & Vertical Tabs:** Layout choices beyond the standard accordion.
 - **Gutenberg Block Support:** Add and customize FAQs visually in the block editor.
 - **Shortcode Support:** Place FAQ sections in any page, post, or widget.
-- **FAQ Schema SEO:** Google-recommended JSON-LD markup for rich results.
-- **AI-Powered Answer Generation:** Generate answers for your FAQs.
-- **Smooth Animations:** Polished open/close transitions.
-- **Fast and Lightweight:** Optimized code with minimal footprint.
-- **Easy to Use:** No coding needed, and 100% ad-free.
+- **FAQ Schema:** Adds schema.org FAQPage markup (JSON-LD) for your questions and answers. It can be turned off in each block.
+- **FAQ Template Library:** 30 ready-made FAQ sections included.
+- **No Coding Needed:** Everything is set up visually, and the plugin shows no ads on your site.
 
 ### Awesome FAQ Pro – Advanced FAQ Builder
 
-Upgrade to [**Awesome FAQ Pro**](https://bplugins.com/products/faq-and-answers/pricing/) for advanced customization, automated layout generation, and AI power.
+[**Awesome FAQ Pro**](https://bplugins.com/products/faq-and-answers/pricing/) is a separate plugin that adds:
 
-**Pro features include:**
-
-- **100+ Ready-Made FAQ Templates:** Exclusive interactive, pre-designed accordion & grid layouts.
-- **Category & Filter FAQ:** Organize your FAQs with filterable tabs for a cleaner presentation.
-- **FAQ Search System:** Real-time live search bar so users find answers instantly.
-- **Multi-Column FAQ Grid:** Multi-column and grid layouts to present FAQs beautifully.
-- **Design & Typography Controls:** Full control over backgrounds, text colors, icons, borders, margins, and typography.
-- **AI-Powered Product FAQ Builder:** Generate product-specific FAQs in seconds using OpenAI (GPT-4o), Anthropic (Claude Sonnet), or the native WordPress 7.0 Connectors API.
-- **WooCommerce Product FAQ Integration:** Show custom FAQ sections directly on product pages, in a dedicated product tab or below the product summary.
-- **Block Editor AI Builder:** Auto-generate Q&A content and dynamically customize layout designs, colors, and backgrounds in Gutenberg using custom prompts.
-- **Global Settings Panel:** Configure AI models, API keys, and display options under **WooCommerce → Settings → FAQ AI Settings**.
-- **Analytics Dashboard:** Track user interactions, views, and clicks to optimize your questions and answers.
-- **New: Ask AI Block** - Interactive AI answer assistant that answers visitor questions instantly using your FAQ content, complete with source citations and user feedback.
-- **New: Bento FAQ Block** - Modern asymmetric bento grid layout for FAQ cards with interactive focused modal previews, custom card sizing, and scroll animations.
-- **New: Nested FAQ Block** - Multi-level accordion structure allowing sub-questions and multi-tier Q&A hierarchy with separate parent/child design controls.
-- **New: FAQ Form Block** - Allow visitors to submit questions directly from the front end with custom form fields and submission management.
-- **New: Image FAQ Block** - Present FAQs alongside images and media with side-by-side or stacked custom layouts.
-- **New: Post FAQ Block** - Dynamically query and display FAQs from WordPress posts or custom post types.
-- **New: Sidebar Tab FAQ Block** - Vertical sidebar navigation with tabbed FAQ categories and smooth seamless switching.
-- **New: Interactive FAQ block (Pro)** - Fourteen interactive FAQ section patterns: Expanding Cards (team), Feature Showcase with image, Numbered Services (dark), Case Study Rows, Dark FAQ with Side Image, Gradient Hero FAQ, Property Gallery, Playful Colour, Minimal Dark List, Colour Panels, Synced Accordion (autoplay), Searchable FAQ with categories, Chat Conversation FAQ (typing animation) and FAQ with Image & Video answers (MP4, YouTube, Vimeo). Each has its own content and style settings, is fully responsive, and is available from the block toolbar, the Pattern switch and the Template Library.
-- **New: Ask AI Dashboard** - Centralized admin dashboard for managing AI provider settings, custom system prompts, real-time query logs, token usage, and visitor feedback analytics.
-- **New: Global Product FAQs** - Write a product FAQ once under **Awesome FAQ › All Product FAQs** and show it automatically on all WooCommerce products, a category, a tag or only the products you pick.
-- **New: Tabbed FAQ Block** - FAQs grouped under tabs, one panel per topic, with a heading and questions in one to five columns. Three designs, fully responsive, with FAQPage schema.
-- **New: Ask AI Themes** - Classic, Spotlight and Nebula designs for the Ask AI block, with matching ready-made templates.
-
-
-### AI-Powered FAQ Builder
-
-Awesome FAQ Pro includes AI-powered tools for creating FAQ content.
-
-You can generate Q&A content directly inside the Gutenberg editor using custom prompts.
-
-For WooCommerce products, the AI FAQ builder can generate product-specific questions and answers using supported AI providers.
-
-Supported AI providers include:
-
-- OpenAI (GPT-4o)
-- Anthropic (Claude Sonnet)
-- Native WordPress 7.0 Connectors API
-
-The AI features are designed to help you create FAQ content faster while still allowing you to review and edit the generated content before publishing.
-
-### WooCommerce Product FAQs
-
-With Awesome FAQ Pro, you can add FAQs directly to WooCommerce product pages.
-
-Choose where your FAQ section appears:
-
-- In a dedicated product tab
-- Below the product summary
-
-You can write product FAQs manually or use the AI-powered product FAQ generator to create an initial set of questions and answers.
-
-This is useful for:
-
-- Product specifications
-- Shipping questions
-- Return policies
-- Product usage
-- Compatibility questions
-- Warranty information
-- Customer support questions
-
-### FAQ Analytics
-
-Awesome FAQ Pro includes an analytics dashboard that helps you understand how visitors interact with your FAQ content.
-
-Track:
-
-- FAQ views
-- Question clicks
-- User interactions
-- Popular questions
-- Engagement
-
-Use these insights to identify the questions visitors care about most and improve your FAQ content.
-
-### Ask AI block features (Pro)
-
-- **Answers from your own content only** – the model receives your matching FAQ snippets and is told to reply from them, so it cannot invent an answer.
-- **Source citations** – every answer can list the FAQ entries it was built from, which is what makes visitors trust it.
-- **Rotating placeholders** – example questions cycle through the empty field so visitors know the box is worth using.
-- **Suggested question chips** – clickable questions under the field that answer instantly.
-- **Visitor feedback** – a customisable question with 👍/👎 buttons, so you can see which answers miss.
-- **Fallback link** – send anyone the assistant could not help to your contact or support page.
-- **Disclaimer line** – editable AI notice under the box.
-- **No answer, no guess** – when nothing is close enough, the visitor gets related questions instead of a made-up answer.
-- **Full design control** – colors for every part (heading, input, chips, answer box, labels, sources, feedback text), typography, background, borders, padding, and alignment.
-
-
-### Ask AI Dashboard (Pro)
-
-Everything the assistant does is reported under **Awesome FAQ → Ask AI**, built around the two questions a site owner actually has: what is this costing me, and what are people asking that I have not answered yet.
-
-https://www.youtube.com/watch?v=sretKkGvDd4
-
-**Dashboard Features:**
-
-- **Questions today** with a trend against the previous 7 days.
-- **Answered for free** – how many replies came from the cache or straight from a FAQ, so cost nothing.
-- **AI calls today** against your daily allowance.
-- **Unanswered** – questions no FAQ covered.
-- **Found helpful** – 👍 and 👎 totals from visitors.
-- A daily bar chart splitting every answer into cached, from a FAQ, and answered by AI, so you can see whether questions are growing and how much of the load stays free.
-
-
-### Nested FAQ Block
-
-Organize related questions into parent and child levels using a multi-level accordion structure.
-
-### FAQ Form Block
-
-Allow visitors to submit questions through a front-end form with supported custom fields and submission management.
-
-### Image FAQ Block
-
-Combine questions and answers with images in supported side-by-side or stacked layouts.
-
-### Post FAQ Block
-
-Query and display FAQ content from supported WordPress posts or custom post types.
-
-### Sidebar Tab FAQ Block
-
-Organize FAQ categories in vertical sidebar navigation with tab-based content switching.
-
-
-## Happy User of Awesome FAQ? ## 
-
-- Join our [Facebook Community Group](https://www.facebook.com/share/g/18kgVFabgK/)
-- Learn from our tutorials on [YouTube Channel](https://www.youtube.com/@bplugins)
-- Or rate [Awesome FAQ](https://wordpress.org/support/plugin/faq-and-answers/reviews/#new-post) on WordPress
+- **More blocks:** Ask AI, Bento FAQ, Nested FAQ, FAQ Form, Image FAQ, Post FAQ, Sidebar Tab FAQ, Tabbed FAQ and Interactive FAQ.
+- **70+ more ready-made templates:** accordion, grid and interactive layouts, in addition to the 30 included in this plugin.
+- **Category filters and live search.**
+- **AI FAQ builder:** draft FAQs in the block editor or for WooCommerce products with OpenAI, Anthropic or the WordPress 7.0 Connectors API.
+- **WooCommerce product FAQs:** in a product tab or below the product summary.
+- **Analytics and Ask AI dashboard:** views, clicks, questions asked and visitor feedback.
 
 
 ### How to Use Awesome FAQ – Quick Start
@@ -196,39 +59,11 @@ Organize FAQ categories in vertical sidebar navigation with tab-based content sw
 **Using a Shortcode:**
 
 1. Go to **Awesome FAQ → Add New FAQ** in the dashboard.
-2. Enter your questions and answers, assign categories if needed, and click **Publish**.
+2. Enter your questions and answers, and click **Publish**.
 3. Copy the generated shortcode and paste it into any post, page, or widget.
 
-**Using WooCommerce Product FAQs (Pro):**
-
-1. Edit a WooCommerce product and scroll to the **Product FAQ — Awesome FAQ** box.
-2. Check **Show FAQ Section on This Product**.
-3. Write FAQs manually or click **Auto-Generate from Product** to draft them with AI.
-4. Pick a theme, click **Update**, and configure global options at **WooCommerce → Settings → FAQ AI Settings**.
-
-### Use Cases
-
-Awesome FAQ can help solve common content and customer-support needs.
-
-- **Product FAQs** – Answer common product questions before customers contact support.
-- **Service FAQs** – Explain services, pricing, policies, and processes.
-- **SaaS FAQs** – Answer questions about software features, plans, integrations, and onboarding.
-- **WooCommerce FAQs** – Provide product-specific information directly on product pages.
-- **Support FAQs** – Reduce repetitive questions by making common answers easy to find.
-- **Documentation FAQs** – Organize common questions for documentation and help centers.
-- **Blog FAQs** – Add useful Q&A sections to blog posts and articles.
-- **Agency FAQs** – Explain services, workflows, pricing, and project processes.
-- **Portfolio FAQs** – Answer questions about services, experience, projects, and availability.
 
 Love the plugin? Want new features? Need support? **[Send your feedback](https://bplugins.com/support/ "Send feedback")**
-
-### ⭐ Check out our other WordPress Plugins
-
-🔥 **[Html5 Audio Player](https://audioplayerwp.com/)** – Best audio player plugin for WordPress.
-🔥 **[Html5 Video Player](https://wpvideoplayer.com/)** – Fully customizable video player plugin.
-🔥 **[PDF Poster](http://pdfposter.com/)** – Display PDFs beautifully on your website.
-🔥 **[StreamCast](https://wordpress.org/plugins/streamcast)** – Powerful radio player plugin.
-🔥 **[3D Viewer](https://3d-viewer.bplugins.com/)** – Display interactive 3D models easily.
 
 == Installation ==
 
@@ -252,63 +87,211 @@ Love the plugin? Want new features? Need support? **[Send your feedback](https:/
 Yes. You don't need any coding knowledge to use the plugin – everything is configured visually.
 
 = Does the plugin contain any ads? =
-No, the plugin is 100% ad-free.
+No. The plugin shows no ads on your site. Its admin dashboard and the block settings sidebar have links to the separate Awesome FAQ Pro plugin; the sidebar card can be hidden.
 
 = How many FAQ areas can I create? =
 There is no limit – you can create unlimited questions, answers, and FAQ sections.
 
-= Does Awesome FAQ add FAQ schema for SEO? =
-Yes. FAQ Schema (JSON-LD) is built in and fully compatible with Google Rich Results, increasing your chances of FAQ rich snippets and "People Also Ask" placements – no extra SEO plugin needed.
+= Will the FAQ schema show my FAQs as rich results in Google? =
+No. Google stopped showing FAQ rich results in Search in May 2026. The plugin still adds schema.org FAQPage markup, which describes your questions and answers to search engines and other tools that read structured data. You can turn it off in the block's FAQ Schema Settings.
 
 = Can I add FAQs to WooCommerce product pages? =
 Yes, with the Pro version you can show FAQ sections on product pages, either in a dedicated product tab or below the product summary, and even auto-generate the FAQs with AI.
 
 = Can I track how visitors use my FAQs? =
-Yes. The analytics dashboard shows which questions get the most views, clicks, and engagement so you can improve your content.
+Yes, with Awesome FAQ Pro. Its analytics dashboard shows which questions get the most views, clicks, and engagement so you can improve your content. The free plugin does not collect any visitor data.
 
 = Does Awesome FAQ support AI-generated questions and answers? =
-The Pro version includes AI-assisted FAQ generation using supported integrations. Available providers and setup requirements depend on the selected feature.
-
-= Can visitors submit their own questions? =
-The Pro FAQ Form Block supports front-end question submissions with configurable fields and submission management.
-
-= Which AI providers does the FAQ generator support? =
-The Pro AI builder supports OpenAI (GPT-4o), Anthropic (Claude Sonnet), and the native WordPress 7.0 Connectors API, which runs a core-registered AI client with zero key setup.
+Yes, with Awesome FAQ Pro. Its AI builder works with OpenAI, Anthropic or the WordPress 7.0 Connectors API.
 
 = Where do I report security bugs found in this plugin? =
 Please report security bugs found in the source code of the Awesome FAQ plugin through the Patchstack Vulnerability Disclosure Program. The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
 
 
+== Source Code ==
+
+The plugin zip holds only the files the plugin needs to run:
+
+* `build/` – the compiled JavaScript and CSS
+* `includes/` – PHP classes and the bundled templates
+* `assets/` – images
+* `languages/` – the translation template
+* `faq-and-answers.php`, `faq-and-answers-block.php`, `uninstall.php` and `readme.txt`
+
+Everything else is public on GitHub: the non-minified source code (`src/`), the build tools (`build-tools/`, `webpack.config.js`, `babel.config.js`) and the package files (`package.json`, `package-lock.json`). You can also report bugs and contribute there:
+
+* **Plugin source:** https://github.com/bPlugins/faq-and-answers-free – tag `2.5.12`
+* **Shared components that `src` imports:** https://github.com/bPlugins/bpl-tools – tag `v3.1.2`
+
+To build: clone both into one folder (`wp-content/plugins/faq-and-answers` and
+`wp-content/plugins/bpl-tools`), check out the tags above, then run `npm ci` and
+`npm run build` in the plugin folder.
+
+== External services ==
+
+This plugin can connect to the services below. Each one is contacted only after the action described for it, and none of them is contacted when the plugin is simply installed and active.
+
+= Google Fonts (fonts.googleapis.com and fonts.gstatic.com) =
+Off by default. Fonts load from Google only after an administrator turns on **Load Google Fonts** in **Awesome FAQ > Demo & Help > Settings**, and only for an FAQ block that has a font chosen in its Typography settings. While it is off, nothing is requested from Google.
+
+* **When:** Only while Load Google Fonts is on, when a page that shows such a block is opened, in the editor and on your site.
+* **Data sent:** The browser of the person viewing the page requests the font from Google, which receives the font name, their IP address, and their browser details.
+* **Terms of service:** https://developers.google.com/fonts/terms
+* **Privacy policy:** https://policies.google.com/privacy
+
+= Freemius checkout (checkout.freemius.com) =
+Processes the purchase when you buy Awesome FAQ Pro. The buy buttons on the **Pricing** and **Feature Comparison** pages open the checkout in a new browser tab. The plugin loads no Freemius script for this.
+
+* **When:** Only when you click a buy button.
+* **Data sent:** The plan, number of sites, and billing cycle you chose, and what you type into the checkout, which goes directly to Freemius. Freemius also receives your IP address and browser details.
+* **Terms of service:** https://freemius.com/terms/
+* **Privacy policy:** https://freemius.com/privacy/
+
+= bPlugins demo site (demo.bplugins.com) =
+The plugin dashboard's Blocks and Demos pages link to live demos of the FAQ themes, and the **Live Preview** link of each template in the editor's FAQ Template Library opens that template's demo page (demo.bplugins.com/demo/faq-and-answers-…). Nothing from the demo site is loaded or embedded in your dashboard or editor; it is only linked.
+
+* **When:** Only when a user clicks a demo or a template's Live Preview link, which opens it on the demo site in a new tab.
+* **Data sent:** The page request, so the demo site receives that user's IP address and browser details.
+* **Terms of service:** https://bplugins.com/terms-of-service/
+* **Privacy policy:** https://bplugins.com/privacy-policy/
+
+= Links to other sites =
+The links below are plain links. Nothing is loaded from or sent to these sites until someone clicks one; it then opens in a new tab.
+
+* **Plugin dashboard (administrators only):** bplugins.com (product page, documentation, support), facebook.com (the bPlugins community group) and wordpress.org (this plugin's page, changelog and reviews).
+* **"Upgrade to Pro" link in the block settings (anyone who can edit posts):** administrators go to the plugin's own Pricing page; everyone else goes to the pricing page on bplugins.com.
+* **Data sent:** The page request, so the site receives that user's IP address and browser details.
+* **Privacy policies:** https://bplugins.com/privacy-policy/, https://www.facebook.com/privacy/policy/ and https://wordpress.org/about/privacy/
+* **Terms of service:** https://bplugins.com/terms-of-service/ and https://www.facebook.com/terms.php
+
+== Credits ==
+
+The sample images in assets/images/samples (faq-sample-1.webp to faq-sample-4.webp and story-1.webp to story-4.webp) were drawn for this plugin by bPlugins and are released under the plugin's license (GPLv3 or later). They are generated by build-tools/generate-sample-images.js in the plugin's source repository (see Source Code).
+
+The block editor's icon picker includes three icon sets, bundled in build/bpl-icons-fontawesome.js, build/bpl-icons-bootstrap.js and build/bpl-icons-lucid.js. They load only when the icon picker is opened.
+
+* **Font Awesome Free 7.3.1** (solid, regular and brand icons) by Fonticons, Inc. – https://fontawesome.com – icons licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The icons are used as SVG; only the fill attribute is left out, so the icon color setting works. No Font Awesome Pro icons are included.
+* **Bootstrap Icons 1.13.2** by The Bootstrap Authors – https://icons.getbootstrap.com – licensed under the [MIT License](https://github.com/twbs/icons/blob/main/LICENSE).
+* **Lucide icons (lucide-static 1.96.0 and @lucide/lab 0.25.0)**, a selection of 260 icons, six of them from older Lucide releases, by Lucide Contributors – https://github.com/lucide-icons/lucide – icon paths in build/bpl-icons-lucid.js – licensed under the [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE); icons derived from Feather are © Cole Bemis under the MIT License.
+
+The compiled JavaScript in /build also includes these libraries:
+
+* **React Router** 7.18.8 © React Training LLC, Remix Software Inc. and Shopify Inc. – https://reactrouter.com – [MIT License](https://github.com/remix-run/react-router/blob/main/LICENSE.md). It brings two small libraries of its own: **cookie** 1.1.1 © Roman Shtylman and Douglas Christopher Wilson – https://github.com/jshttp/cookie – MIT License, and **set-cookie-parser** 2.7.3 © Nathan Friedly – https://github.com/nfriedly/set-cookie-parser – MIT License.
+* **React DOM** 18.3.1, only its few-line `react-dom/client` entry, which calls the React DOM that WordPress itself loads – https://react.dev – © Facebook, Inc. and its affiliates – [MIT License](https://github.com/facebook/react/blob/main/LICENSE).
+* **Immer** 11.2.26 © Michel Weststrate – https://immerjs.github.io/immer/ – [MIT License](https://github.com/immerjs/immer/blob/main/LICENSE).
+* **dnd kit** (@dnd-kit/core 6.3.1, sortable 10.0.0, utilities 3.2.2, modifiers 9.0.0, accessibility 3.1.1) © Claudéric Demers – https://dndkit.com – [MIT License](https://github.com/clauderic/dnd-kit/blob/master/LICENSE).
 
 == Screenshots ==
 
-1. FAQ Admin Dashboard
-2. Add New FAQ (ShortCode)
-3. Default FAQ
-4. Theme 2
-5. Theme 3
-6. Theme 4
-7. Theme 5
-8. Theme 6
-9. Theme 7
-10. Gutenberg Block Support
-11. Gutenberg Block Settings
+1. FAQ Block for the Block Editor: Add the Awesome FAQ block to any post or page, type your questions and answers, and switch between the seven free themes from the block toolbar.
+2. Seven Free FAQ Themes: Default, Theme One, Theme Two, Theme Three, Theme Four, Multi-Column and Vertical Tabs are all included in the free plugin.
+3. Classic Accordion FAQ: A clean accordion: visitors click a question to open or close its answer. Colors, typography, spacing and icons are yours to change.
+4. Answers with Images: Theme Four shows an image next to each answer. Theme Two numbers every question.
+5. Multi-Column FAQ: Show every question and answer at once in a two-column card grid, ideal for short answers.
+6. Vertical Tabs FAQ: Questions sit on vertical tabs side by side and the answer opens next to them.
+7. FAQ Template Library: Open the FAQ Template Library from the editor toolbar, browse 30 ready-made FAQ sections by category and import one in a click.
+8. Style Every Part: Set typography, colors, background and padding for questions, answers and icons from the block sidebar, with a live preview.
+9. FAQ Posts and Shortcodes: Build an FAQ under Awesome FAQ and paste its [faq id] shortcode into any page, widget or page builder.
 
-== Changelog == 
+== Changelog ==
+
+= 2.5.12 - 2026-12-27 =
+* Security: Fixed stored XSS issues in FAQ answers, icons and Custom HTML markup (Contributor role and above).
+* Security: Block colors, sizes and icons are cleaned before they are shown.
+* Security: Getting Started steps in the dashboard accept only bold and code text.
+* Improve: The Template Library shows only the included templates; online templates are removed.
+* Improve: Questions work with the keyboard and screen readers.
+* Improve: Added 147 new icons and updated the bundled libraries.
+* Improve: Plugin styles no longer clash with other plugins.
+* Improve: The readme lists all external links and the zip contents.
+* Fix: The block works in Appearance > Widgets, and an FAQ opened right after page load is no longer empty.
+* Fix: The Our Plugins page opens on WordPress 6.5, and multi-word template search works.
+
+
+= 2.5.10 - 2026-12-19 =
+* Fix: In the block settings, the FAQ items of Theme One are named by their question instead of all showing "General".
+* Fix: The Blocks page no longer shows "Activate All" and "Deactivate All" while there is no block to switch; the buttons changed nothing.
+* Fix: The dashboard menu, the Welcome page labels and the Getting Started tabs can be translated.
+* Fix: The shortcode's "Copy To Clipboard" tooltip is set as plain text.
+* Improve: The FAQ Schema setting says that a page gets one FAQ schema: when several FAQ blocks on a page have it on, only the first one is used.
+* Improve: The Awesome FAQ Pro feature list describes the FAQ Image Block as a separate block, since Theme Four of this plugin already shows images next to answers.
+* Improve: The readme names the Lucide version the icon picker uses.
+* Improve: The "Our Plugins" page of the dashboard lists all bPlugins plugins.
+* Improve: Updated the shared bpl-tools components to version 3.1.1.
+
+
+= 2.5.9 - 2026-12-17 =
+* Security: An answer or an old FAQ's custom field that contained HTML written as entities could run a script on the page (stored XSS, Author role and above). Answers now reach the page exactly as they were saved.
+* Fix: A template imported from the Template Library is sanitized on the server before it is inserted: its HTML and block settings are filtered, while its text, layout and SVG icons stay the same.
+* Fix: Template Library favorites and the Blocks page settings are sanitized before they are read.
+* Fix: Importing template images no longer loads a WordPress admin file itself.
+* Fix: The "Get more with Awesome FAQ Pro" card lists only what Awesome FAQ Pro adds; FAQ Schema is part of this free plugin.
+* Fix: The Template Library and its 30 templates are listed as part of this free plugin; the Welcome, Pricing and Feature Comparison pages show the 70+ templates of Awesome FAQ Pro as more templates, not as the library itself.
+* Fix: The plugin's CSS animations have their own names (afaq…), so they can no longer clash with a theme's or another plugin's animation of the same name. An unused "slideIn" animation was removed.
+* Fix: No PHP notice is logged when build/block.json is missing (an incomplete upload); the block is simply not registered until the file is back.
+* Fix: An online template without a thumbnail on the bPlugins template hosts shows a placeholder in the Template Library instead of a live preview, so browsing the library never loads images from any other host.
+* Fix: The Awesome FAQ block is always available. A site where an older version had saved it as switched off showed it as On on the Blocks page while every FAQ block was unsupported.
+* Fix: FAQ posts no longer appear in the site's search results, where their links led to a "not found" page. FAQs shown with the block or the shortcode are not affected.
+* Fix: The Feature Comparison and Pricing pages show the full feature names, and the names can be translated.
+* Fix: The dashboard changelog matches this readme (2.5.3 date and 2.4.0 entries).
+* Fix: The FAQ list says "No FAQs found." when it is empty, instead of a message about a shortcode, and the "Add New" label no longer ends with a space.
+* Fix: The Troubleshooting template no longer says Google FAQ rich results can appear after a few weeks; it says Google stopped showing them in May 2026, as this readme does. FAQs already inserted from the template are not changed.
+* Fix: The readme no longer says FAQs can be given categories; categories are part of Awesome FAQ Pro.
+* Fix: When the images of an online template are imported, the request names only the plugin and its version, no longer the site address.
+* Fix: The Connect screen of the Template Library lists exactly what is sent. It no longer mentions usage tracking, which this plugin does not have.
+* Improve: Removed category settings that none of the seven themes of this plugin used or showed. Saved FAQs are not changed.
+* Update: React Router 7.18.8 and Immer 11.2.15.
+
+
+= 2.5.8 - 2026-12-13 =
+* Fix: The Pricing and Feature Comparison pages show plan data that ships with the plugin; they no longer request anything from another server.
+* Fix: The "Our Plugins" page only links to WordPress's own plugin screens; it no longer installs or activates plugins itself.
+* Fix: The FAQ list and the FAQ editor show the shortcode as [faq id=…] again, the same as Awesome FAQ Pro and versions before 2.5.7. [afaq id=…], shown by 2.5.7, keeps working.
+* Fix: The Docs and Demo links of the Awesome FAQ block on the Blocks page open working pages again.
+* Fix: The "Upgrade to Pro" link in the block settings opens the right page when WordPress is installed in a subdirectory, and for Editors and Authors.
+* Fix: The Feature Comparison, Pricing and Welcome pages list multi-column layouts, colour/icon/typography controls and FAQ Schema as free features, and no longer show Pro features as free.
+* Fix: The Template Library accepts only its own categories, page sizes and page numbers, keyword searches are no longer cached, and a saved Favorites list keeps at most 500 templates per type, so requests cannot fill the database.
+* Fix: The editor, the FAQ list and the dashboard no longer stop with a PHP error when a file in build/ is missing or only partly written.
+* Fix: Images imported with a template are checked by their real file type, not only by their file name, before they are added to the Media Library.
+* Fix: Template Library thumbnails of online templates are shown only from bPlugins' own template hosts.
+* Fix: When the plugin is deleted, Awesome FAQ Pro is looked for in the plugins folder WordPress reports, so a moved wp-content folder is handled.
+* Fix: When the plugin is deleted with "Delete plugin data" on, the FAQs and settings are kept while Awesome FAQ Pro is installed, also when Pro is switched off, because Pro uses the same FAQs.
+* Improve: The block settings card names Awesome FAQ Pro in plain words, without a "PRO" label.
+* Improve: The Demos page lists the demos of Awesome FAQ Pro under their own heading, after the demos of this plugin.
+* Improve: Updated the shared bpl-tools components to version 2.3.0.
+* Update: React Router 7.18.7 and Immer 10.2.0, the newest releases of the versions the plugin uses. React Router again uses its own cookie 1.x library in the build.
+* Improve: In the block editor, the shared spacing classes (.mt10, .gap0 …) apply only inside this plugin's own settings panels, and the shortcode box uses afaq-prefixed classes, so they cannot restyle other plugins' elements.
+* Improve: Removed leftover names and a dependency the plugin did not use; the release scripts also run on Windows.
+
+
+= 2.5.7 - 2026-12-09 =
+* Fix: Every feature included in this plugin now works without a license.
+* Fix: The FAQ post type is no longer locked to a single block - add headings, images, columns and other core blocks around the FAQ.
+* Fix: FAQ schema now includes every question instead of the first four.
+* Fix: The Column setting (Layout Design panel) is now available in this plugin; it was shown as a Premium setting.
+* Fix: The templates included with the plugin are always available in the Template Library.
+* Fix: FAQs made with the old FAQ editor are filtered for safe HTML before they are shown.
+* Improve: Favorite templates are saved for each user.
+* Fix: Google Fonts are off by default. A new Settings page (Awesome FAQ > Demo & Help > Settings) has a "Load Google Fonts" switch; while it is off, a chosen font is applied without loading anything from Google.
+* New: Settings page option to delete all FAQs and plugin settings when the plugin is deleted (off by default).
+* Improve: Updated the shared bpl-tools components to version 2.0.1. The plugin ships one translation template (languages/faq-and-answers.pot); translations come from translate.wordpress.org.
+* Fix: Sample images are bundled with the plugin instead of loaded from a remote site.
+* Improve: Documented external services and the public source code in this readme; added the minimum PHP version to the plugin header.
+* Improve: The plugin dashboard no longer loads fonts from Google Fonts; it uses the WordPress admin font.
+* Improve: No stylesheet is printed on other admin pages for the plugin's menu items.
+* Improve: Removed the bundled usage-tracking opt-in SDK. The plugin no longer shows an opt-in screen or redirects after activation, and sends no usage data.
+* Fix: The plugin's text uses its own text domain (faq-and-answers), and the block settings, the dashboard's how-to steps and the icon picker can now be translated.
+* Improve: The block's editor styles apply only to the FAQ block; other blocks in the editor are no longer changed.
+* Improve: The "Get more with Awesome FAQ Pro" card in the block settings can be hidden.
+* Improve: Removed the Black Friday deal page, the promo banner and the All Product FAQs preview menu item.
+
 
 = 2.5.6 - 2026-12-02 =
-* New: Black Friday deal page (free version) - a "Black Friday" item under the Awesome FAQ menu with live sale prices, a countdown and one-click checkout with the coupon applied.
-* Improve: The Black Friday promo banner and the Plugins page link now open the deal page and stay live until December 7, 2026.
-* Improve: The deal page, banner and link hide themselves automatically on Pro sites and after the sale ends.
+* New: Black Friday deal page and promo banner, live until December 7, 2026 (removed in 2.5.7).
 
 = 2.5.5 - 2026-11-25 =
-* New: Global Product FAQs (Pro) - write a product FAQ once under Awesome FAQ › All Product FAQs and show it on all WooCommerce products, a category, a tag or selected products.
-* New: Tabbed FAQ block (Pro) - FAQs grouped under tabs, one panel per topic, with one to five columns, three designs and FAQPage schema.
-* New: Interactive FAQ block (Pro) - fourteen interactive FAQ section patterns, available from the block toolbar, the Pattern switch and the Template Library.
-* New: Ask AI block themes (Pro) - Classic, Spotlight and Nebula designs, plus new Ask AI templates in the Template Library.
-* New: Video Tutorial link in the Ask AI dashboard sidebar.
-* New: All Product FAQs menu item on the free version, with a preview of the Pro feature.
 * Improve: More ready-made templates and patterns in the Template Library.
+* New in Awesome FAQ Pro: Global Product FAQs, Tabbed FAQ block, Interactive FAQ block and Ask AI block themes.
 
 = 2.5.4 - 2026-11-17  =
 * Added: Discount Promo Banner in Dashboard.
@@ -321,39 +304,29 @@ Please report security bugs found in the source code of the Awesome FAQ plugin t
 
 = 2.5.2 - 2026-09-26  =
 * Fix: javascript line length and improve plugin performance.
-* Fix: Fixed AI function is invoked indirectly
+* Fix: Fixed AI function is invoked indirectly (Pro)
 
 = 2.5.1 - 2026-09-22  =
 * Fix: Shortcode attributes issue
 * Fix: javascript line length
 
 = 2.5.0 - 2026-09-20  =
-* New: Add 50+ Ready Pages Template library 
-* New: Image FAQ - Image based question answer display 
-* New: FAQ Form Block - Allow visitors to submit questions directly from the front end with custom form fields and submission management.
-* New: FAQ Sidebar Tab Block - Vertical sidebar navigation with tabbed FAQ categories and smooth seamless switching.
-* New: FAQ Post - Display FAQs from WordPress posts or custom post types.
+* New: Template Library with ready-made FAQ pages.
+* New in Awesome FAQ Pro: Image FAQ, FAQ Form, FAQ Sidebar Tab and FAQ Post blocks.
 
 = 2.4.0 - 2026-08-19  =
-* New: Ask AI Block - Interactive AI answer assistant that answers visitor questions instantly using your FAQ content, complete with source citations and user feedback.
-* New: Bento FAQ Block - Modern asymmetric bento grid layout for FAQ cards with interactive focused modal previews, custom card sizing, and scroll animations.
-* New: Nested FAQ Block - Multi-level accordion structure allowing sub-questions and multi-tier Q&A hierarchy with separate parent/child design controls.
-* New: Ask AI Dashboard - Centralized admin dashboard for managing AI provider settings, custom system prompts, real-time query logs, token usage, and visitor feedback analytics.
-* Improve: Advanced IP rate limiting, abuse protection, and custom fallback support link options for Ask AI interactions.
+* New in Awesome FAQ Pro: Ask AI, Bento FAQ and Nested FAQ blocks, and the Ask AI dashboard with rate limiting and abuse protection.
 
 
 = 2.3.0 - 2026-06-21 = 
-* New: WooCommerce Product FAQ Integration with flexible placement (Product Tab vs. Below Summary).
-* New: AI-Powered WooCommerce Product FAQ Generator supporting OpenAI (GPT-4o), Anthropic (Claude Sonnet), and native WordPress 7.0 Connectors.
-* New: WooCommerce Settings Panel for global AI provider selection, API key configuration, and default display options.
-* New: AI-Powered Gutenberg FAQ Builder allowing users to generate Q&A content and dynamically customize layout designs, colors, and backgrounds using custom prompts.
-* Improve: Auto-retries and exponential backoffs for AI client requests to ensure stable connections. 
+* New in Awesome FAQ Pro: WooCommerce Product FAQs, with an AI generator and settings panel, and an AI-powered FAQ builder in the editor.
 
  
 = 2.2.0 - 2026-04-25 =
-* New: AI-powered answer generation for FAQs.
-* New: Analytics dashboard to track user interactions and popular questions.
-* New: Advanced Classic Editor Support and New One Premium Theme.
+* New: AI-powered answer generation for FAQs (Pro).
+* New: Analytics dashboard to track user interactions and popular questions (Pro).
+* New: Advanced Classic Editor Support (Pro).
+* New: One premium theme (Pro).
 
 = 2.1.0 - 2026-04-04 = 
 * Add new two theme.
@@ -363,7 +336,6 @@ Please report security bugs found in the source code of the Awesome FAQ plugin t
 
 = 2.0.4 - 2026-01-18 =
 * Add FAQ Schema (JSON-LD).
-* Fully compatible with Google Rich Results (FAQ rich snippet).
 
 = 2.0.3 - 2025-12-23 =
 * Add new template. 
@@ -389,24 +361,14 @@ Please report security bugs found in the source code of the Awesome FAQ plugin t
 * Initial Release
 
 
-
 == Upgrade Notice ==
 
-= 2.0.4 - 2026-01-18 =
-* Add FAQ Schema (JSON-LD).
-* Fully compatible with Google Rich Results (FAQ rich snippet).
+= 2.5.12 =
+Security release: fixes stored XSS issues and closes other ways to misuse a block's design values (Contributor role and above). Please update. Existing FAQs need no change; clear your page cache after updating. The Template Library no longer loads online templates.
 
-= 2.0.3 - 2025-12-23 =
-* Add new template.
+= 2.5.10 =
+Fixes the FAQ item names of Theme One in the block settings and makes more of the dashboard translatable. Includes the 2.5.9 security fix (stored XSS, Author role and above); please update.
 
-= 2.0.2 - 2025-12-03 =
-* Reduced PHP code.
+= 2.5.7 =
+All features in this plugin now work without a license, and the FAQ post type accepts any core block. Online templates are now opt-in.
 
-= 2.0.1 - 2025-12-01 =
-* Add new template & smooth open/close animations. Performance & bug fixes.
-
-= 2.0.0 - 2025-11-24 =
-* Updated with new a lot features and major updates of the plugin
-
-= 1.0.0 =
-* Initial Release

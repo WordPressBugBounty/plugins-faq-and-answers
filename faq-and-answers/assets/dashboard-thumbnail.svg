@@ -31,30 +31,30 @@
 		<rect x='52' y='182' width='210' height='3' rx='2' fill='url(#tAccent)' />
 
 		<rect x='52' y='206' width='138' height='30' rx='15' fill='rgba(79,142,247,0.18)' stroke='#4F8EF7' stroke-width='1' />
-		<text x='121' y='225' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#7AADFF'>⚡ AI Powered</text>
+		<text x='121' y='225' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#7AADFF'>Accordion</text>
 
 		<rect x='200' y='206' width='148' height='30' rx='15' fill='rgba(156,108,232,0.18)' stroke='#9C6CE8' stroke-width='1' />
-		<text x='274' y='225' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#BEA0FF'>🛒 WooCommerce</text>
+		<text x='274' y='225' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#BEA0FF'>Vertical Tabs</text>
 
 		<rect x='52' y='248' width='126' height='30' rx='15' fill='rgba(0,188,212,0.18)' stroke='#00BCD4' stroke-width='1' />
-		<text x='115' y='267' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#4DD6E8'>📊 Analytics</text>
+		<text x='115' y='267' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#4DD6E8'>Multi-Column</text>
 
 		<rect x='190' y='248' width='130' height='30' rx='15' fill='rgba(233,30,140,0.18)' stroke='#E91E8C' stroke-width='1' />
-		<text x='255' y='267' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#FF6EC7'>🔍 SEO Schema</text>
+		<text x='255' y='267' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#FF6EC7'>FAQ Schema</text>
 
 		<rect x='52' y='290' width='118' height='30' rx='15' fill='rgba(76,175,80,0.18)' stroke='#4CAF50' stroke-width='1' />
-		<text x='111' y='309' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#7CDA80'>14 Themes</text>
+		<text x='111' y='309' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#7CDA80'>7 Free Themes</text>
 
 		<rect x='182' y='290' width='140' height='30' rx='15' fill='rgba(255,152,0,0.18)' stroke='#FF9800' stroke-width='1' />
-		<text x='252' y='309' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#FFB74D'>Classic Editor</text>
+		<text x='252' y='309' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#FFB74D'>30 Templates</text>
 
-		<text x='52' y='378' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='white'>12+</text>
-		<text x='52' y='398' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>Beautiful Themes</text>
+		<text x='52' y='378' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='white'>7</text>
+		<text x='52' y='398' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>Free Themes</text>
 
 		<line x1='148' y1='360' x2='148' y2='405' stroke='rgba(255,255,255,0.12)' stroke-width='1' />
 
-		<text x='162' y='378' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='white'>3</text>
-		<text x='162' y='398' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>AI Providers</text>
+		<text x='162' y='378' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='white'>30</text>
+		<text x='162' y='398' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>Templates</text>
 
 		<line x1='230' y1='360' x2='230' y2='405' stroke='rgba(255,255,255,0.12)' stroke-width='1' />
 
@@ -67,7 +67,7 @@
 		<rect x='180' y='422' width='90' height='26' rx='7' fill='rgba(255,255,255,0.08)' />
 		<text x='225' y='439' text-anchor='middle' font-family='Arial,sans-serif' font-size='11' font-weight='600' fill='rgba(255,255,255,0.75)'>Shortcode</text>
 
-		<text x='52' y='484' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.4)'>Analytics Dashboard</text>
+		<text x='52' y='484' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.4)'>Fast &amp; Lightweight</text>
 		<rect x='52' y='494' width='16' height='42' rx='3' fill='url(#tBar1)' opacity='0.7' />
 		<rect x='74' y='506' width='16' height='30' rx='3' fill='url(#tBar1)' opacity='0.55' />
 		<rect x='96' y='498' width='16' height='38' rx='3' fill='url(#tBar1)' opacity='0.7' />
@@ -98,16 +98,16 @@
 		<rect x='452' y='160' width='160' height='7' rx='3' fill='rgba(255,255,255,0.12)' />
 
 		<rect x='434' y='200' width='416' height='44' rx='10' fill='rgba(255,255,255,0.03)' stroke='rgba(255,255,255,0.08)' stroke-width='1' />
-		<text x='452' y='226' font-family='Arial,sans-serif' font-weight='600' font-size='13' fill='rgba(255,255,255,0.72)'>Can I use AI to generate FAQs automatically?</text>
+		<text x='452' y='226' font-family='Arial,sans-serif' font-weight='600' font-size='13' fill='rgba(255,255,255,0.72)'>Can I show the FAQ with a shortcode?</text>
 		<path d='M830 215 L830 229 L840 222 Z' fill='rgba(255,255,255,0.35)' />
 		<rect x='728' y='214' width='56' height='18' rx='9' fill='rgba(79,142,247,0.28)' />
-		<text x='756' y='226' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' font-weight='700' fill='#7AADFF'>⚡ AI</text>
+		<text x='756' y='226' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' font-weight='700' fill='#7AADFF'>Shortcode</text>
 
 		<rect x='434' y='256' width='416' height='44' rx='10' fill='rgba(255,255,255,0.03)' stroke='rgba(255,255,255,0.08)' stroke-width='1' />
-		<text x='452' y='282' font-family='Arial,sans-serif' font-weight='600' font-size='13' fill='rgba(255,255,255,0.72)'>Does it work with WooCommerce products?</text>
+		<text x='452' y='282' font-family='Arial,sans-serif' font-weight='600' font-size='13' fill='rgba(255,255,255,0.72)'>Can I start from a ready-made template?</text>
 		<path d='M830 271 L830 285 L840 278 Z' fill='rgba(255,255,255,0.35)' />
 		<rect x='710' y='270' width='76' height='18' rx='9' fill='rgba(156,108,232,0.28)' />
-		<text x='748' y='282' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' font-weight='700' fill='#BEA0FF'>WooCommerce</text>
+		<text x='748' y='282' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' font-weight='700' fill='#BEA0FF'>Templates</text>
 
 		<rect x='434' y='312' width='416' height='44' rx='10' fill='rgba(255,255,255,0.03)' stroke='rgba(255,255,255,0.08)' stroke-width='1' />
 		<text x='452' y='338' font-family='Arial,sans-serif' font-weight='600' font-size='13' fill='rgba(255,255,255,0.72)'>Is JSON-LD FAQ Schema included for SEO?</text>
@@ -115,7 +115,7 @@
 		<rect x='722' y='326' width='64' height='18' rx='9' fill='rgba(233,30,140,0.28)' />
 		<text x='754' y='338' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' font-weight='700' fill='#FF6EC7'>Schema</text>
 
-		<text x='434' y='380' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.4)'>12 Beautiful Themes</text>
+		<text x='434' y='380' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.4)'>7 Free Themes</text>
 		<rect x='434' y='390' width='64' height='36' rx='7' fill='#4F8EF7' />
 		<rect x='434' y='394' width='64' height='7' rx='3' fill='rgba(255,255,255,0.45)' />
 		<rect x='434' y='406' width='46' height='6' rx='3' fill='rgba(255,255,255,0.25)' />
@@ -136,15 +136,15 @@
 		<rect x='794' y='406' width='40' height='6' rx='3' fill='rgba(255,255,255,0.25)' />
 
 		<rect x='434' y='442' width='200' height='44' rx='9' fill='rgba(79,142,247,0.12)' stroke='rgba(79,142,247,0.3)' stroke-width='1' />
-		<text x='534' y='461' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#7AADFF'>⚡ AI-Powered FAQs</text>
-		<text x='534' y='477' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' fill='rgba(122,173,255,0.65)'>OpenAI · Anthropic · Groq</text>
+		<text x='534' y='461' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#7AADFF'>Template Library</text>
+		<text x='534' y='477' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' fill='rgba(122,173,255,0.65)'>30 ready-made FAQ sections</text>
 
 		<rect x='646' y='442' width='218' height='44' rx='9' fill='rgba(0,188,212,0.12)' stroke='rgba(0,188,212,0.3)' stroke-width='1' />
-		<text x='755' y='461' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#4DD6E8'>📊 Analytics Tracking</text>
-		<text x='755' y='477' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' fill='rgba(77,214,232,0.65)'>User interactions · Popular Q&amp;A</text>
+		<text x='755' y='461' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#4DD6E8'>Style Controls</text>
+		<text x='755' y='477' text-anchor='middle' font-family='Arial,sans-serif' font-size='10' fill='rgba(77,214,232,0.65)'>Colors · Icons · Typography</text>
 
 		<rect x='434' y='500' width='416' height='44' rx='9' fill='rgba(255,255,255,0.04)' stroke='rgba(255,255,255,0.07)' stroke-width='1' />
 		<text x='490' y='524' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>✅ Gutenberg Block</text>
 		<text x='618' y='524' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>✅ Shortcode</text>
-		<text x='718' y='524' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>✅ Classic Editor</text>
+		<text x='718' y='524' font-family='Arial,sans-serif' font-size='11' fill='rgba(255,255,255,0.5)'>✅ FAQ Schema</text>
 	</svg>

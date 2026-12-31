@@ -1,0 +1,4655 @@
+# Copyright (C) 2026 bPlugins
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Awesome FAQ – answer questions before customers ask 2.5.12\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/faq-and-answers\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-27T08:57:36+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: faq-and-answers\n"
+
+#: build/index.js:1
+#: build/admin-dashboard.js:254
+msgid "Get Pro now →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:255
+msgid "See what Pro adds to the free plugin."
+msgstr ""
+
+#. translators: %d: Number of Pro-only features.
+#: build/index.js:1
+#: build/admin-dashboard.js:257
+#, js-format
+msgid "<strong>%d</strong> feature is exclusive to Pro."
+msgid_plural "<strong>%d</strong> features are exclusive to Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Annual savings percentage.
+#: build/index.js:1
+#: build/admin-dashboard.js:238
+#: build/admin-dashboard.js:259
+#, js-format
+msgid "Save %d%%"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:259
+msgid "Free forever — all the essentials to get started."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:259
+msgid "Everything in Free, plus advanced features and priority support."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:261
+msgid "forever"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:261
+msgid "You Already Have It"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:261
+msgid "Get Pro →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:261
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:262
+msgid "Filter features…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:262
+msgid "Clear filter"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:263
+msgid "Feature"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:263
+msgid "Free"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:263
+msgid "Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:263
+msgid "No features match your search."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:264
+msgid "Pro only"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:265
+msgid "Included"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:265
+msgid "Not included"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:235
+#: build/admin-dashboard.js:250
+msgid "Monthly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:250
+msgid "/mo · billed monthly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:235
+#: build/admin-dashboard.js:251
+msgid "Yearly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:251
+msgid "/yr · billed yearly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:235
+#: build/admin-dashboard.js:251
+msgid "Lifetime"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:251
+msgid "one-time"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:253
+msgid "Compare"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:253
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:254
+msgid "Want the Pro features?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:254
+msgid "Upgrade to Pro and get every feature, future updates, and priority support — backed by a 14 days money-back guarantee."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:320
+msgid "Plugin from bPlugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:320
+msgid "Toggle navigation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:284
+msgid "Lottie Player lets you embed any type of LottieFiles animations into WordPress Gutenberg blocks. Enhances your website with dynamic motion graphics."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:286
+msgid "bBlocks enhances the Gutenberg editor with over 60 custom blocks for layout, content, and design, turning it into a powerful WordPress page builder."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:266
+msgid "WooCommerce 3D product viewer and 3D model viewer with free AR. Rotate, zoom, place in room. GLB, glTF, OBJ, STL. Block, Elementor, shortcode."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:268
+msgid "Responsive HTML5 video player for WordPress. Embed MP4, WebM, OGG, YouTube & Vimeo with shortcodes or blocks – customizable, fast, SEO-friendly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:270
+msgid "Embed PDF files in WordPress with a responsive PDF viewer, flipbook, shortcode and Gutenberg block, plus print, download and view analytics."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:272
+msgid "Advanced Post Block lets you add dynamic post grids, lists, sliders, and tickers. Filter content by category, tag, author, or custom post type."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:274
+msgid "Maximize your WordPress site's potential with our versatile HTML5 Audio Player plugin. Seamlessly play .mp3, .wav, .ogg, and more audio files."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:276
+msgid "Advance Custom HTML lets you write and display HTML, CSS, PHP, and other code snippets on WordPress with live preview and syntax highlighting."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:278
+msgid "Embed PDF, Word, Excel & PowerPoint in WordPress. PDF viewer, 3D flipbook and document library with Gutenberg block & Elementor widget."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:280
+msgid "Create responsive image and content carousels in Gutenberg. Captions, autoplay, effects, navigation – build elegant sliders with no code."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:282
+msgid "Responsive sliders from images, posts, WooCommerce, videos, feeds or blocks — 50+ templates and AI styling. Block editor & shortcode."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:297
+msgid "Made by bPlugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:297
+msgid "Discover more plugins from our team"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:297
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Each one opens on WordPress's own install screen."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:298
+msgid "Search plugins…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:144
+#: build/admin-dashboard.js:227
+#: build/admin-dashboard.js:298
+msgid "Clear search"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:299
+msgid "Sort by"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:299
+msgid "Popular"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:299
+msgid "Top Rated"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:299
+msgid "A–Z"
+msgstr ""
+
+#. translators: %d: Number of plugins. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin-dashboard.js:301
+#, js-format
+msgid "<strong>%d</strong> plugin matching \"<search />\""
+msgid_plural "<strong>%d</strong> plugins matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of plugins.
+#: build/index.js:1
+#: build/admin-dashboard.js:302
+#, js-format
+msgid "<strong>%d</strong> plugin"
+msgid_plural "<strong>%d</strong> plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:303
+msgid "No plugins match"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:303
+msgid "Try a different keyword."
+msgstr ""
+
+#. translators: %s: Plugin rating, e.g. 4.5.
+#: build/index.js:1
+#: build/admin-dashboard.js:289
+#, js-format
+msgid "%s out of 5"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:290
+msgid "Activate in Plugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:290
+msgid "View & Install"
+msgstr ""
+
+#. translators: %s: Number of active installations, e.g. 20k.
+#: build/index.js:1
+#: build/admin-dashboard.js:293
+#, js-format
+msgid "%s+ active installs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:290
+#: build/admin-dashboard.js:294
+msgid "Active"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:238
+#: build/admin-dashboard.js:322
+msgid "Pricing"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:238
+msgid "Pick the plan that fits your project"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:238
+msgid "Same on every plan"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:238
+msgid "Everything you get, on every license"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:239
+msgid "Every feature is available on every license tier. The only difference is how many sites you can activate the plugin on."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:242
+msgid "Unlimited Sites"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:241
+msgid "Single Site"
+msgstr ""
+
+#. translators: %d: Number of sites.
+#: build/index.js:1
+#: build/admin-dashboard.js:242
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:242
+msgid "For agencies & enterprise"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:242
+msgid "For solo creators"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:242
+msgid "For freelancers"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:242
+msgid "Most Popular"
+msgstr ""
+
+#. translators: %s: Price per site.
+#: build/index.js:1
+#: build/admin-dashboard.js:245
+#, js-format
+msgid "≈ $%s per site"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:245
+msgid "Use on every site you build."
+msgstr ""
+
+#. translators: %s: Monthly equivalent price.
+#: build/index.js:1
+#: build/admin-dashboard.js:246
+#, js-format
+msgid "Billed yearly · $%s/mo"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:246
+msgid "One-time payment, pay once forever."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:246
+msgid "Billed monthly, cancel anytime."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:247
+msgid "No plans available right now."
+msgstr ""
+
+#: build/index.js:1
+#: includes/Templates/LayoutSet.php:311
+#: includes/Templates/LayoutSet.php:353
+#: includes/Templates/LayoutSet.php:382
+#: build/admin-dashboard.js:249
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:241
+msgid "/mo"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:241
+msgid "/yr"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:309
+msgid "Danger Zone"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:310
+msgid "Delete plugin data on uninstall"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/index.js:1
+#: build/admin-dashboard.js:311
+#, js-format
+msgid "When enabled, every piece of %s data is wiped from your database the moment the plugin is uninstalled."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:311
+msgid "What will be permanently deleted:"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:312
+msgid "This action cannot be undone. Deactivating the plugin alone is non-destructive — your data is only deleted when you also click \"Delete\" on the plugins screen."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:313
+msgid "Toggle data deletion on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:313
+msgid "Deletion is ON"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:313
+msgid "Deletion is OFF"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:313
+msgid "Data will be removed on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:314
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:314
+#: build/admin-dashboard.js:327
+msgid "Saving…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:314
+msgid "Dismiss"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:315
+msgid "Enable data deletion on uninstall?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:315
+#: build/index.js:264
+#: build/template-library.js:77
+msgid "Close"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:316
+msgid "Switching this on means that the next time this plugin is uninstalled, all data, configurations, and settings will be permanently removed from your database."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:316
+msgid "There is no recovery once data is deleted. Make sure you have a recent backup."
+msgstr ""
+
+#. translators: Keep <code>DELETE</code> untranslated, the user has to type that exact word.
+#: build/index.js:1
+#: build/admin-dashboard.js:318
+msgid "Type <code>DELETE</code> to confirm"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:318
+msgid "Cancel"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:319
+msgid "Enable deletion"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:305
+#: build/admin-dashboard.js:324
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:306
+msgid "All plugin posts and custom post types"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:306
+msgid "Plugin settings and options"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:306
+msgid "Layout configuration and meta data"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:306
+msgid "Taxonomy terms and associations"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:306
+msgid "All tracking and analytics data"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:307
+#: build/admin-dashboard.js:322
+msgid "Settings"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:307
+msgid "Manage plugin preferences"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/index.js:1
+#: build/admin-dashboard.js:308
+#, js-format
+msgid "Control how %s behaves on your site. Destructive options live in their own clearly-marked zone."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:308
+msgid "Data deletion is enabled"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:308
+msgid "Your data is protected"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:308
+msgid "All plugin data will be permanently removed if the plugin is uninstalled."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:309
+msgid "Even if you deactivate or uninstall the plugin, your settings and data stay intact."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:202
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:204
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:204
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:204
+msgid "Contact Support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:205
+msgid "Join Our Community"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:205
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:205
+msgid "Join Now →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:205
+msgid "Request a Feature"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:205
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:206
+msgid "Submit Request →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:206
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:206
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:207
+msgid "Leave a Review"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:197
+msgid "Read Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:197
+msgid "View Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:192
+msgid "Plugin active"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/index.js:1
+#: build/admin-dashboard.js:194
+#, js-format
+msgid "Welcome to %s"
+msgstr ""
+
+#. translators: %s: Current user's first name.
+#: build/index.js:1
+#: build/admin-dashboard.js:195
+#, js-format
+msgid "Hi <strong>%s</strong>,"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:195
+msgid "Watch the quick start video (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:196
+msgid "Watch quick start · 2 min"
+msgstr ""
+
+#. translators: %d: Button number.
+#: build/index.js:1
+#: build/index.js:296
+#, js-format
+msgid "Button %d"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:292
+msgid "Button Group"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:290
+msgid "Repeat:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:290
+msgid "Size:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:291
+msgid "Overlay Color:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:288
+#: build/index.js:291
+msgid "Clear"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:285
+#: build/index.js:485
+#: build/index.js:486
+#: build/index.js:492
+#: build/index.js:494
+#: build/index.js:496
+msgid "Background"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:287
+msgid "Type:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:281
+#: build/index.js:288
+#: build/index.js:479
+msgid "Color:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:255
+#: build/index.js:282
+#: build/index.js:289
+msgid "Image"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:289
+msgid "Position"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:289
+msgid "Attachment:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "Initial"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+#: build/index.js:310
+msgid "Scroll"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "Fixed"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "Local"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "No Repeat"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "Repeat"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "Repeat X"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:283
+msgid "Repeat Y"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:372
+#: build/index.js:54
+#: build/index.js:282
+#: build/index.js:283
+#: build/index.js:284
+#: build/index.js:310
+#: build/index.js:463
+msgid "Default"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:284
+msgid "Cover"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:284
+#: build/index.js:310
+msgid "Auto"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:284
+msgid "Contain"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:282
+#: build/index.js:306
+#: build/index.js:310
+msgid "Solid"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:282
+#: build/index.js:310
+msgid "Gradient"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:279
+msgid "Reset"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:275
+msgid "Palette"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:276
+msgid "Custom"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:276
+msgid "Global Colors"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:277
+msgid "Customize"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:277
+msgid "Theme Colors"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:475
+msgid "Border:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:476
+msgid "Top-left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:477
+msgid "Top-right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:477
+msgid "Bottom-right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:477
+msgid "Bottom-left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:478
+msgid "Width:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:478
+msgid "Style:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:479
+msgid "Sides:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:480
+msgid "Radius:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Image:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Upload"
+msgstr ""
+
+#: build/index.js:1
+msgid "Replace"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:238
+#: build/index.js:246
+msgid "Remove"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blur:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Space:"
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:7
+#: build/icon-library.js:9
+msgid "All Icons"
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:6
+#: build/icon-library.js:13
+msgid "Icon Library"
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:14
+msgid "Filter by name..."
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:15
+msgid "Could not load the icons. Please close and reopen the library to try again."
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:15
+msgid "Loading icons..."
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:15
+msgid "No icons found matching your search."
+msgstr ""
+
+#: build/index.js:1
+#: build/icon-library.js:17
+msgid "Insert"
+msgstr ""
+
+#: build/index.js:1
+#: includes/class-afaq-duplicate.php:40
+#: build/index.js:238
+#: build/index.js:246
+msgid "Duplicate"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:141
+#: build/icon-library.js:1
+msgid "Loading..."
+msgstr ""
+
+#: build/index.js:1
+msgid "Or"
+msgstr ""
+
+#: build/index.js:1
+msgid "URL"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:247
+#: build/index.js:249
+msgid "Enter URL"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:464
+msgid "Google Fonts are off."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:464
+msgid "This font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:465
+msgid "Turn on Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:465
+msgid "Ask an administrator to turn on Google Fonts."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:471
+msgid "Load Google Font"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:469
+#: build/index.js:471
+msgid "Weight:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:472
+msgid "Font Size:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:472
+msgid "Font Style:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:473
+msgid "Text Transform:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:473
+msgid "Text Decoration:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:474
+msgid "Line Height:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:475
+msgid "Letter Spacing:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:465
+msgid "Typography:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:468
+msgid "Font Family:"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:469
+msgid "Search Font"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:463
+msgid "Capitalize"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:463
+msgid "Uppercase"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:463
+msgid "Lowercase"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:463
+msgid "Underline"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:464
+msgid "Overline"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:464
+msgid "Line Through"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+#: build/index.js:463
+#: build/index.js:464
+msgid "None"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:306
+#: build/index.js:462
+msgid "Normal"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:462
+msgid "Italic"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:463
+msgid "Oblique"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:306
+msgid "Dashed"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Flip Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Flip Up"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Flip Down"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom In"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom In Up"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom In Down"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom In Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom In Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom Out"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom Out Up"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:306
+msgid "Dotted"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom Out Down"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom Out Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:312
+msgid "Zoom Out Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:306
+msgid "Double"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:306
+msgid "Groove"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:307
+msgid "Inset"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:307
+msgid "Outset"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:307
+msgid "Ridge"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:307
+msgid "All Sides"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+msgid "Top"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+#: build/index.js:488
+#: build/index.js:490
+msgid "Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+msgid "Bottom"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+#: build/index.js:488
+#: build/index.js:490
+msgid "Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+msgid "Top Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+msgid "Top Bottom"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+msgid "Top Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:308
+msgid "Top Right Bottom"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Top Right Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Top Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Right Bottom"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Right Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Right Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:309
+msgid "Rose Pink"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:306
+msgid "Hover"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Sky Blue"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Sunset Orange"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Emerald Green"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Lavender Red"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Violet Purple"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Hidden"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:310
+msgid "Visible"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Up"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Down"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Up Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Up Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Down Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Fade Down Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:311
+msgid "Flip Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:138
+#: build/admin-dashboard.js:162
+msgid "live demo (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:139
+msgid "documentation (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:139
+msgid "Required"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:141
+msgid "All Blocks"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:144
+msgid "Search..."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:144
+msgid "Search blocks"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:145
+msgid "Activate All"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:145
+msgid "Deactivate All"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:146
+msgid "No blocks found matching your search..."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:142
+msgid "Saved successfully!"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:142
+msgid "Failed to save"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:142
+msgid "Saving changes..."
+msgstr ""
+
+#. translators: 1: Number of demos, 2: Demo category name.
+#: build/index.js:1
+#: build/admin-dashboard.js:221
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s"
+msgid_plural "<strong>%1$d</strong> demos in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of demos. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin-dashboard.js:222
+#, js-format
+msgid "<strong>%d</strong> demo matching \"<search />\""
+msgid_plural "<strong>%d</strong> demos matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of demos.
+#: build/index.js:1
+#: build/admin-dashboard.js:223
+#, js-format
+msgid "<strong>%d</strong> demo"
+msgid_plural "<strong>%d</strong> demos"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Name of a demo of the separate Awesome FAQ Pro plugin.
+#: build/index.js:1
+#: build/admin-dashboard.js:225
+#, js-format
+msgid "%s (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:225
+msgid "Open demo"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:225
+msgid "Live Demos"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/index.js:1
+#: build/admin-dashboard.js:226
+#, js-format
+msgid "See the %s in action"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:226
+msgid "Browse ready-made demos - click any card to open the live demo in a new tab."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:226
+msgid "Search demos…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:227
+#: build/template-library.js:63
+msgid "All"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:228
+msgid "No demos found"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:228
+msgid "Try a different search or category."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:229
+msgid "Demos of Awesome FAQ Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:229
+msgid "These demos show themes and blocks of Awesome FAQ Pro, a separate plugin. They are not included in this plugin."
+msgstr ""
+
+#. translators: 1: Number of demos, 2: Demo category name. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin-dashboard.js:220
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s matching \"<search />\""
+msgid_plural "<strong>%1$d</strong> demos in %2$s matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:321
+msgid "Our Plugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:321
+msgid "Upgrade Pro"
+msgstr ""
+
+#: build/index.js:1
+#: includes/Templates/CoreSet.php:270
+#: build/admin-dashboard.js:198
+msgid "Getting Started"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:198
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:201
+msgid "Read the Full Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:201
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:201
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:324
+msgid "Load the fonts chosen in the FAQ block's Typography settings from Google Fonts (fonts.googleapis.com and fonts.gstatic.com). While this is on, the browser of everyone who views a page with such a block, in the editor and on your site, requests the font from Google, which receives their IP address and browser details. While it is off, nothing is requested from Google and a chosen font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:324
+#: build/admin-dashboard.js:326
+msgid "Load Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:326
+msgid "On"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:327
+msgid "Off"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:327
+msgid "Fonts chosen in the FAQ block load from Google."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:327
+msgid "Nothing is loaded from Google."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:322
+msgid "Feature Comparison"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:321
+msgid "Welcome"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:322
+msgid "Blocks"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:322
+msgid "Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:160
+msgid "Blocks in Awesome FAQ Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:160
+msgid "Awesome FAQ Pro is a separate plugin. These blocks come with it and are not part of this plugin."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:162
+msgid "See Pricing"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:209
+msgid "Free Plan"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:209
+#: build/index.js:259
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:157
+#: build/admin-dashboard.js:377
+msgid "Post FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:157
+msgid "Sidebar Post Tab"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:158
+#: build/admin-dashboard.js:377
+msgid "FAQ Form"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:158
+#: build/admin-dashboard.js:376
+msgid "Nested FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:158
+#: build/admin-dashboard.js:376
+msgid "Bento FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:159
+#: build/admin-dashboard.js:378
+msgid "Image FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:159
+#: build/admin-dashboard.js:379
+msgid "Interactive FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:159
+#: build/admin-dashboard.js:379
+msgid "Tabbed FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:159
+msgid "Ask AI"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:327
+#: build/index.js:258
+msgid "Get more with Awesome FAQ Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "Gutenberg"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "Add the FAQ Block"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "Open the block editor. Click <strong>+</strong> or type <strong>/Awesome FAQ</strong>."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:335
+msgid "Open Editor"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:335
+msgid "Add FAQs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:335
+msgid "Add questions and answers directly inside the block settings, or start from a template in the Template Library."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:335
+msgid "Style Accordions"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:335
+msgid "Adjust layouts, colors, custom icons, and typography under block settings in the sidebar."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:336
+msgid "Publish"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:336
+msgid "Hit the <strong>Publish</strong> button when your FAQ section is ready."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+#: build/admin-dashboard.js:336
+msgid "Shortcode"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:336
+msgid "Create a FAQ CPT"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:336
+msgid "Go to <strong>Awesome FAQ -> Add New</strong> to create and save a new FAQ post."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:337
+msgid "Add FAQ CPT"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:337
+msgid "Go to the <strong>Awesome FAQ</strong> list page and copy the generated shortcode e.g., <code>[faq id=\"123\"]</code>."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:337
+msgid "View Shortcodes"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:338
+msgid "Paste Shortcode"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:338
+msgid "Paste your copied shortcode into any page, post, or widget text area."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:338
+msgid "Save Page"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:338
+msgid "Save or update the page to see the interactive accordion FAQ load on the frontend."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:338
+msgid "Elementor"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:337
+#: build/admin-dashboard.js:338
+msgid "Copy Shortcode"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:339
+msgid "Create and configure your FAQ, then copy the shortcode <code>[faq id=\"123\"]</code> from the list."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:339
+msgid "Open Elementor"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:339
+msgid "Open any page or post with the Elementor Editor."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:339
+msgid "Add Shortcode Widget"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:339
+msgid "Search for the <strong>Shortcode</strong> widget in the Elementor panel and drag it to your section."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:340
+msgid "Paste and Save"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:340
+msgid "Paste your FAQ shortcode into the widget settings and save the page."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:363
+msgid "View More Changelogs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:372
+msgid "See All Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:372
+#: build/index.js:54
+msgid "Theme One"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:372
+#: build/index.js:54
+msgid "Theme Two"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:373
+#: build/index.js:54
+msgid "Theme Three"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:373
+#: build/index.js:54
+msgid "Theme Four"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:373
+#: build/index.js:55
+msgid "Multi-Column Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:373
+#: build/index.js:55
+msgid "Vertical Tabs Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:374
+msgid "Category wise Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:374
+msgid "Minimalist Search Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:374
+msgid "Hero Category & Search Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:375
+msgid "Side-by-Side Preview Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:375
+msgid "Badge List Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:375
+msgid "WooCommerce FAQ Tabs Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:376
+msgid "WooCommerce FAQ Tabs Open Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:377
+msgid "Ask AI FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:377
+msgid "Sidebar FAQ"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:378
+msgid "Sidebar Post Tab- Two"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:378
+msgid "Image FAQ - Two"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:379
+msgid "Tabbed FAQ One"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:380
+msgid "Buy Now ➜"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:380
+msgid "Same powerful features on every plan — just choose how many sites you need. One payment, lifetime license."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:380
+msgid "Can I upgrade my plan later?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:380
+msgid "Yes. You can move to a license for more sites at any time from your account."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:380
+msgid "Will I receive updates if I purchase a lifetime license?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:381
+msgid "Yes. A lifetime license includes lifetime updates and never expires, so there are no renewal fees."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:381
+msgid "Do you offer refunds?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:381
+msgid "Yes. Every plan has a 14-day money-back guarantee."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:381
+msgid "14 days money back"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:381
+msgid "Risk-free purchase"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Lifetime updates"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "On every plan"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Priority support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Get help when you need it"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Secure checkout"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Powered by Freemius"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "7 FAQ Themes"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Fully Responsive FAQ Layouts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:382
+msgid "Two-Column & Horizontal FAQs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "Multi-Column FAQ Layouts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "Color, Icon & Typography Controls"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "FAQ Schema for Search Engines"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "FAQ Template Library with 30 Templates"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "Gutenberg Block Support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "ShortCode to use FAQ Anywhere"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:383
+msgid "Smooth FAQ Animations"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:384
+msgid "Fast & Lightweight Performance"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:384
+msgid "70+ More Premium FAQ Templates"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:384
+msgid "FAQ Categories & Filters"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "Built-In FAQ Search"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "Extra Layouts & Animations"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "FAQ Analytics & User Interaction Tracking Dashboard"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "WooCommerce Product FAQ Integration"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "AI-Powered WooCommerce FAQ Generator"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "AI Generate FAQ Builder – Generate Q&A and Designs for Support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:385
+msgid "Bento FAQ – Modern bento layouts with interactive FAQ."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:386
+msgid "Nested FAQ – Multi-level FAQ structure with parent-child questions"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:386
+msgid "Ask AI – AI answers from FAQ content with citations and visitor feedback"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:386
+msgid "Ask AI Dashboard – Manage AI settings, prompts, token usage and visitor feedback"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:386
+msgid "All FAQs (the Awesome FAQ post type) and their revisions"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:387
+msgid "Plugin settings: Google Fonts and disabled blocks"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:387
+msgid "Favorite templates and cached template lists"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:333
+msgid "Start Now"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:333
+msgid "Accordion"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:333
+msgid "Tabs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:333
+msgid "Multi-Column"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "Gutenberg Block"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "FAQ Schema"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "Template Library"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin-dashboard.js:334
+msgid "Features"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:539
+msgid "Copy the shortcode and use it anywhere."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:536
+#: build/shortcode.js:1
+msgid "Copied Successfully!"
+msgstr ""
+
+#: build/index.js:1
+#: includes/class_faaAdmin.php:178
+#: build/index.js:536
+#: build/index.js:538
+#: build/shortcode.js:2
+msgid "Copy To Clipboard"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:241
+msgid "Item"
+msgstr ""
+
+#. translators: 1: Item label, e.g. Card. 2: Item number.
+#: build/index.js:1
+#: build/index.js:243
+#: build/index.js:244
+#, js-format
+msgid "%1$s %2$d:"
+msgstr ""
+
+#. translators: %s: Item label, e.g. Slide.
+#: build/index.js:1
+#: build/index.js:245
+#, js-format
+msgid "Add New %s"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:256
+msgid "Question"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:256
+msgid "A Classic Editor for answers is available in Awesome FAQ Pro, a separate plugin."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:256
+msgid "Answer"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:260
+msgid "Theme Switch"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:260
+msgid "Theme"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:260
+msgid "FAQ Schema Settings"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:260
+msgid "Enable FAQ Schema"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:261
+msgid "A page gets one FAQ schema: if several FAQ blocks on the same page have it on, only the first one is used. Keep it on in one block per page."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:261
+msgid "A limit on the FAQ items in the schema is available in Awesome FAQ Pro, a separate plugin."
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:262
+msgid "FAQ Item"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:263
+msgid "FAQ Icon"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:264
+msgid "Loading icons…"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:264
+msgid "Open"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:257
+msgid "Premium FAQ Themes & Layouts"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:257
+msgid "AI-Powered FAQ Builder (Q&A, Layouts & Designs)"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:257
+msgid "Analytics Dashboard for Questions & Clicks"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:257
+msgid "WooCommerce Product FAQ + AI Generator"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:259
+msgid "Hide"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:498
+#: build/index.js:502
+msgid "More Themes"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:487
+msgid "Number Typography"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:487
+msgid "Title Typography"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:487
+msgid "Number Color"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:487
+msgid "Title Color"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:488
+msgid "Title  Align"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:489
+msgid "Subtitle Typography"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:490
+msgid "Subtitle Color"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:490
+msgid "subTitle  Align"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:488
+#: build/index.js:490
+msgid "Center"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:491
+msgid "Question Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:493
+msgid "Answer Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:491
+#: build/index.js:493
+msgid "Typography"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:495
+msgid "Icon Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:495
+msgid "Size"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:492
+#: build/index.js:494
+#: build/index.js:496
+msgid "Color"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:485
+#: build/index.js:493
+#: build/index.js:494
+#: build/index.js:497
+msgid "Padding"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:485
+#: build/index.js:497
+msgid "Border"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:483
+msgid "Layout Design"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:483
+msgid "Column"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:484
+msgid "Row Gap"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:484
+msgid "Column Gap"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:485
+msgid "Card Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:485
+msgid "Container Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:486
+msgid "Number Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:486
+msgid "Header Style"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:78
+msgid "Filters & Categories"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:79
+msgid "Load More"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:74
+msgid "Patterns"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:74
+msgid "Pages"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:75
+msgid "Favorites"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:64
+msgid "Search templates…"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:64
+msgid "Search templates"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:64
+msgid "Categories"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:69
+msgid "Preview (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:71
+msgid "Remove from favorites"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:71
+msgid "Add to favorites"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:73
+msgid "Import"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:74
+msgid "No Templates Found!!"
+msgstr ""
+
+#: build/index.js:1
+#: includes/Templates/Templates.php:223
+#: build/template-library.js:66
+msgid "The template could not be imported. Please try again."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:79
+msgid "Templates Library"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:89
+msgid "FAQ Template Library"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:89
+msgid "Awesome FAQ Templates"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:54
+msgid "General"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:54
+msgid "Style"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: faq-and-answers.php
+msgid "Awesome FAQ – answer questions before customers ask"
+msgstr ""
+
+#. Description of the plugin
+#: faq-and-answers.php
+msgid "Create responsive, customizable FAQ sections with ready-made templates, using a Gutenberg block or a shortcode."
+msgstr ""
+
+#. Author of the plugin
+#: faq-and-answers.php
+msgid "bPlugins"
+msgstr ""
+
+#. Author URI of the plugin
+#: faq-and-answers.php
+msgid "https://bplugins.com"
+msgstr ""
+
+#: faq-and-answers-block.php:255
+#: includes/class_faaAdmin.php:35
+#: includes/class_faaAdmin.php:38
+msgid "Awesome FAQ"
+msgstr ""
+
+#. translators: %s: FAQ title
+#: includes/class-afaq-duplicate.php:39
+#, php-format
+msgid "Duplicate “%s”"
+msgstr ""
+
+#: includes/class-afaq-duplicate.php:70
+msgid "This FAQ could not be found."
+msgstr ""
+
+#: includes/class-afaq-duplicate.php:75
+msgid "You are not allowed to duplicate this FAQ."
+msgstr ""
+
+#. translators: %s: original FAQ title
+#: includes/class-afaq-duplicate.php:85
+#, php-format
+msgid "%s (Copy)"
+msgstr ""
+
+#: includes/class-afaq-duplicate.php:146
+msgid "FAQ duplicated as a draft."
+msgstr ""
+
+#: includes/class-afaq-duplicate.php:148
+msgid "Edit the copy"
+msgstr ""
+
+#: includes/class-afaq-options.php:107
+#: includes/class_faaAjax.php:34
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-afaq-options.php:137
+msgid "Google Fonts are on. Fonts chosen in the FAQ block now load from Google."
+msgstr ""
+
+#: includes/class-afaq-options.php:138
+msgid "Google Fonts are off. Nothing is loaded from Google."
+msgstr ""
+
+#: includes/class-afaq-options.php:157
+msgid "Data deletion enabled. Your FAQs and settings will be deleted when the plugin is deleted."
+msgstr ""
+
+#: includes/class-afaq-options.php:158
+msgid "Your FAQs and settings will be kept when the plugin is deleted."
+msgstr ""
+
+#: includes/class_faaAdmin.php:36
+msgid "FAQ sections for the Awesome FAQ block and shortcode."
+msgstr ""
+
+#: includes/class_faaAdmin.php:39
+msgid "FAQ"
+msgstr ""
+
+#: includes/class_faaAdmin.php:40
+msgid "Add New"
+msgstr ""
+
+#: includes/class_faaAdmin.php:41
+msgid "Add New FAQ"
+msgstr ""
+
+#: includes/class_faaAdmin.php:42
+msgid "Edit FAQ"
+msgstr ""
+
+#: includes/class_faaAdmin.php:43
+msgid "New FAQ"
+msgstr ""
+
+#: includes/class_faaAdmin.php:44
+msgid "View FAQ"
+msgstr ""
+
+#: includes/class_faaAdmin.php:45
+msgid "Search FAQ"
+msgstr ""
+
+#: includes/class_faaAdmin.php:46
+msgid "No FAQs found."
+msgstr ""
+
+#: includes/class_faaAdmin.php:76
+#: includes/class_faaAdmin.php:79
+msgid "Demo & Help"
+msgstr ""
+
+#: includes/class_faaAdmin.php:107
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class_faaAdmin.php:166
+msgid "ShortCode"
+msgstr ""
+
+#: includes/class_faaAdmin.php:167
+msgid "Date"
+msgstr ""
+
+#: includes/class_faaAjax.php:30
+#: includes/Templates/Templates.php:125
+msgid "Invalid request."
+msgstr ""
+
+#. translators: %s: FAQ post ID used in the shortcode.
+#: includes/class_faaPlugin.php:297
+#, php-format
+msgid "Error: Awesome FAQ with ID %s not found."
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:135
+#: includes/Templates/CoreSet.php:52
+#: includes/Templates/CoreSet.php:57
+#: includes/Templates/CoreSet.php:62
+#: includes/Templates/LayoutSet.php:365
+msgid "Getting started"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:136
+msgid "Sales pages"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:137
+msgid "Support pages"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:139
+msgid "Automotive"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:140
+msgid "Education / Courses"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:141
+msgid "Fashion Lookbook"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:142
+msgid "Finance & Legal"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:143
+msgid "Fitness / Diet"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:144
+msgid "Food Menu"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:145
+msgid "Health"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:146
+msgid "Hotel Suites"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:147
+msgid "Nonprofit / Charity"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:148
+msgid "Product Features"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:149
+msgid "Projects / Portfolios"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:150
+#: includes/Templates/ShowcaseSet.php:96
+msgid "Real Estate Zones"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:151
+msgid "Services"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:152
+msgid "Speakers & Performers"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:153
+msgid "Travel Destination"
+msgstr ""
+
+#: includes/Templates/BuiltIn.php:154
+msgid "Visual Storytelling"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:53
+msgid "How long does setup take?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:54
+msgid "Most people are finished in under ten minutes. Install the plugin, drop a block on a page and start typing — there is nothing to configure first."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:58
+msgid "Will it match my theme?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:59
+msgid "Yes. Every block inherits your theme's colours and typography to begin with, and each of those can be overridden per block if you want something different."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:63
+msgid "Can I put the same questions on more than one page?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:64
+msgid "Save the block as a synced pattern and place it wherever you need it. Editing the pattern updates every page carrying it, so nothing has to be kept in step by hand."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:67
+#: includes/Templates/CoreSet.php:72
+msgid "Billing"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:68
+msgid "Can I change plan later?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:69
+msgid "Any time, in either direction. Upgrades take effect immediately and you only pay the difference for the rest of the term."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:73
+msgid "What is your refund policy?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:74
+msgid "Thirty days, no questions asked. Write to support and the money goes back the way it came."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:79
+msgid "Help Centre"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:84
+msgid "How can we help?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:85
+msgid "The questions we are asked most often, answered."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:103
+#: includes/Templates/CoreSet.php:108
+msgid "Display"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:104
+msgid "The block shows nothing on the page"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:105
+msgid "Nine times in ten the page is cached. Clear the cache, then reload with a hard refresh. If it is still empty, check the block is not set to a category that has no questions in it."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:109
+msgid "My colours are being ignored"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:110
+msgid "Something in the theme is winning on specificity. Open the block, set the colour you want, and if it still does not take, look for an !important rule in the theme's stylesheet against the same element."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:113
+#: includes/Templates/CoreSet.php:118
+msgid "Behaviour"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:114
+msgid "Questions will not open when clicked"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:115
+msgid "A JavaScript error elsewhere on the page stops every script after it, including this one. Open the browser console and fix whatever is reported first — it is rarely this plugin."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:119
+msgid "The layout breaks on mobile only"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:120
+msgid "Check the width you set for the block. A fixed pixel width wider than a phone screen cannot fold, so use a percentage or leave it unset and let the block fill its column."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:123
+#: includes/Templates/CoreSet.php:128
+msgid "Search engines"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:124
+msgid "Why does Google not show FAQ rich results?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:125
+msgid "Google stopped showing FAQ rich results in May 2026. The FAQ schema still describes your questions to search engines and other tools; keep it on one block per page."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:129
+msgid "Two FAQ blocks on one page, which one wins?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:130
+msgid "Neither reliably. Pick the block a search engine should read, and switch the schema off on the other one in its settings."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:136
+msgid "Find the symptom, then the fix. Most of these take under a minute."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:174
+msgid "Troubleshooting"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:179
+msgid "Something not working?"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:202
+#: includes/Templates/CoreSet.php:207
+#: includes/Templates/CoreSet.php:212
+#: includes/Templates/CoreSet.php:217
+#: includes/Templates/CoreSet.php:222
+#: includes/Templates/CoreSet.php:227
+msgid "Projects"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:203
+msgid "Brand Identity Design"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:204
+msgid "Comprehensive visual identity system including logo design, color palette, typography guidelines, and brand assets."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:208
+msgid "Website Design & Development"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:209
+msgid "Custom responsive WordPress website crafted with modern UI/UX principles, high performance, and SEO optimization."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:213
+msgid "E-commerce Product Showcase"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:214
+msgid "Conversion-focused online store experience with seamless checkout, product filtering, and mobile optimization."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:218
+msgid "Mobile App Interface Design"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:219
+msgid "User-centric iOS and Android mobile app UI design focused on intuitive navigation and seamless user journeys."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:223
+msgid "Marketing Campaign Visuals"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:224
+msgid "High-converting social media templates, ad banners, and promotional graphics tailored for your target audience."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:228
+msgid "Corporate Presentation Design"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:229
+msgid "Professional pitch deck and slide presentation design that effectively communicates your business story and metrics."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:233
+msgid "Projects and Case Studies"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:234
+msgid "This section highlights a selection of projects I've worked on, showing how I approach different challenges and deliver practical, well-crafted solutions for clients."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:235
+msgid "Let's Work Together"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:294
+#: includes/Templates/CoreSet.php:299
+msgid "Content"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:295
+msgid "Every question has an answer"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:296
+msgid "Read the section end to end before publishing. A question with nothing under it is worse than no question at all — it tells a visitor you knew to ask it and stopped there."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:300
+msgid "The answers say what happens next"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:301
+msgid "An answer that stops at “yes” leaves the reader where they started. Finish each one with the link or the step they need."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:304
+#: includes/Templates/CoreSet.php:309
+msgid "Technical"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:305
+msgid "Only one block carries FAQ schema"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:306
+msgid "Two sets of FAQ markup on one page compete with each other. Pick the block a search engine should read and switch schema off on the rest."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:310
+msgid "It reads correctly on a phone"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:311
+msgid "Open the page on an actual phone, not just a narrow window. Check the tap targets, the font size, and that nothing scrolls sideways."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:348
+msgid "Before You Go Live"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:349
+msgid "Four essential things worth checking before publishing your site. Open each checklist item for guidance on completing your pre-launch audit."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:350
+msgid "Start Pre-Launch Audit"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:353
+msgid "Launch Checklist"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:377
+msgid "Straight away"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:378
+msgid "Today — you get a confirmation"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:379
+msgid "An email with your order number arrives within a few minutes. If it has not, check the spam folder before writing to us — that is where it is nine times out of ten."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:382
+#: includes/Templates/CoreSet.php:387
+msgid "This week"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:383
+msgid "Day 1 to 2 — we get in touch"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:384
+msgid "Someone reads what you sent and replies with either the answer or the one question we need to get started. Always a person, never a form response."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:388
+msgid "Day 3 to 5 — the work starts"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:389
+msgid "You get access to a shared board where you can see what is being worked on and what is waiting on you. No status meetings."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:392
+#: includes/Templates/CoreSet.php:397
+msgid "Later"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:393
+msgid "Week 2 — first thing to look at"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:394
+msgid "Something real, on a staging site, that you can click. We would rather show you early and be wrong than show you late and be close."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:398
+msgid "Week 4 — handover"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:399
+msgid "Everything live, plus the recording and notes on how to change it yourself. Support carries on after that whether or not you need it."
+msgstr ""
+
+#: includes/Templates/CoreSet.php:404
+msgid "What Happens Next"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:409
+msgid "What happens next"
+msgstr ""
+
+#: includes/Templates/CoreSet.php:410
+msgid "From the moment you order to the day it is yours."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:70
+#: includes/Templates/DesignSet.php:75
+#: includes/Templates/DesignSet.php:80
+msgid "Tickets"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:71
+msgid "How do I download my e-tickets?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:72
+msgid "Once your purchase is confirmed your electronic tickets are generated straight away and sent to your registered email address as a PDF attachment. You can also reach them at any time from the My Orders section of your dashboard. For a faster entry, save the QR codes to your phone wallet and let the staff on the door scan them from your screen."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:76
+msgid "Are the tickets fully refundable?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:77
+msgid "Refunds are available up to seventy-two hours before the doors open, less the booking fee. Inside that window the ticket can still be transferred to somebody else, which most people find easier than asking for the money back."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:81
+msgid "Can I change the attendee name?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:82
+msgid "Yes, and free of charge, right up until the morning of the event. Open the order, choose Edit attendee, and a fresh ticket is issued to the new name while the old one is voided."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:85
+msgid "Event"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:86
+msgid "What if the event is cancelled?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:87
+msgid "Everybody who bought a ticket is refunded in full, booking fee included, to the card that paid. You do not need to ask — the money goes back automatically within five working days and we write to tell you it has."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:138
+msgid "Event Ticket Booking"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:143
+msgid "Event Ticket Booking FAQ"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:173
+#: includes/Templates/DesignSet.php:178
+#: includes/Templates/DesignSet.php:183
+#: includes/Templates/SectorSet.php:43
+#: includes/Templates/SectorSet.php:48
+msgid "Booking"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:174
+msgid "How do I book a home service?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:175
+msgid "Pick the service you need, choose a time that suits you, add your address and confirm. The booking is accepted straight away and matched to a verified professional working in your area — there is no callback to wait for."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:179
+msgid "What happens after booking confirmation?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:180
+msgid "You get a confirmation with the name and photograph of the professional assigned to you, and a message on the morning of the visit with a narrower arrival window. Both also appear under Bookings in your account."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:184
+msgid "Can I reschedule my booking easily?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:185
+msgid "Up to four hours before the slot, yes, and as many times as you need. Open the booking, choose a new slot, and the professional is notified for you. Inside four hours it counts as a late change and a small fee applies."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:188
+#: includes/Templates/DesignSet.php:198
+msgid "Service"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:189
+msgid "How are service professionals assigned?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:190
+msgid "By trade, by distance and by rating, in that order. Everybody on the platform is background checked and carries their own insurance, and anyone whose rating falls below four stars stops receiving new work until it recovers."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:193
+msgid "Payment"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:194
+msgid "What payment methods are available?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:195
+msgid "Card, bank transfer and the usual digital wallets. Nothing is taken until the job is marked complete, so a visit that does not happen is never a visit you have paid for."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:199
+msgid "How is service quality ensured?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:200
+msgid "Every job is rated, and every rating is read. Work that falls short is put right at our expense within seven days — you do not pay twice to have something finished properly."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:265
+msgid "Home Service Booking"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:270
+msgid "Easy Home Service Booking Guide"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:296
+msgid "Consulting"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:297
+msgid "How can business consulting improve company growth?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:298
+msgid "Consulting helps an organisation see where the opportunities actually are, work through the operational problems holding it back, and put a plan behind the answer. The value is rarely the advice on its own — it is having someone whose whole job that week is the decision you have been putting off."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:301
+#: includes/Templates/DesignSet.php:316
+#: includes/Templates/LayoutSet.php:556
+msgid "Support"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:302
+msgid "Why is professional IT support important?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:303
+msgid "Because the cost of an outage is almost never the outage. Monitored systems, tested backups and somebody who answers out of hours turn a day lost into an hour lost, and that difference compounds across a year."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:306
+msgid "Marketing"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:307
+msgid "What benefits does digital marketing provide?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:308
+msgid "Reach you can measure and spend you can stop. Every channel reports what it returned, which means the budget moves towards what is working rather than towards what was agreed in January."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:311
+msgid "Delivery"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:312
+msgid "How does project management ensure success?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:313
+msgid "By making scope, owner and date visible to everyone at once. Most projects do not fail on capability — they fail because two people held different versions of the same deadline for six weeks."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:317
+msgid "Why invest in customer support services?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:318
+msgid "Support is where a customer finds out whether the promise was real. It is also the cheapest research a company can buy: the same three questions arriving every week are a product decision waiting to be made."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:368
+#: includes/Templates/LayoutSet.php:310
+msgid "FAQs"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:370
+msgid "Frequently Asked Questions About Business Services"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:382
+msgid "Business Services"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:422
+#: includes/Templates/DesignSet.php:428
+msgid "Styles"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:423
+msgid "What makes bold abstract art so visually powerful?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:424
+msgid "Abstract work gives up the job of depicting something, and gets colour, form and texture back in exchange. Nothing in the frame tells you what to think about it, so the reading is yours — which is why two people can stand in front of the same canvas and describe two different paintings."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:429
+msgid "How does minimalist line art say so much with so little?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:430
+msgid "By trusting the eye to finish the sentence. A single continuous line describing a shoulder reads as a whole figure because we supply the rest without noticing, and the restraint is what makes the gesture land."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:434
+#: includes/Templates/DesignSet.php:440
+msgid "Medium"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:435
+msgid "Can digital tools replace canvas and paintbrush?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:436
+msgid "They replace some of the constraints, not the practice. Undo, layers and infinite colour change what is easy, but they do not change what is worth making — and plenty of painters work in both without feeling they have swapped one for the other."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:441
+msgid "Why is mixed media considered the most expressive form?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:442
+msgid "Because the materials argue with each other. Paper against paint against thread gives a surface with real depth and real accident in it, and the places where two materials refuse to sit together are usually the places the eye goes first."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:499
+msgid "Gallery Questions"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:504
+msgid "About the Work"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:505
+msgid "What people ask most often about the pieces on show."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:535
+#: includes/Templates/DesignSet.php:540
+#: includes/Templates/DesignSet.php:643
+#: includes/Templates/DesignSet.php:648
+#: includes/Templates/LayoutSet.php:155
+msgid "Products"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:536
+#: includes/Templates/DesignSet.php:644
+msgid "What materials do you use?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:537
+msgid "Solid North American oak, top-grain leather and recycled fabric, and nothing that needs an asterisk. Every piece is built the way furniture was built before veneer became the default, which is the reason we are comfortable quoting decades rather than years."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:541
+#: includes/Templates/DesignSet.php:649
+msgid "Is assembly required for items?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:542
+msgid "Most pieces arrive assembled. The few that do not — beds, and the larger dining tables — take two people about twenty minutes with the tool included in the box, and there is nothing to buy separately."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:545
+#: includes/Templates/DesignSet.php:550
+#: includes/Templates/DesignSet.php:555
+#: includes/Templates/DesignSet.php:653
+#: includes/Templates/DesignSet.php:658
+#: includes/Templates/DesignSet.php:663
+msgid "Orders"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:546
+#: includes/Templates/DesignSet.php:654
+msgid "Do you offer custom sizes?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:547
+msgid "On tables, shelving and beds, yes. Send the measurements you need and you will have a quote and a lead time within two working days. Custom pieces carry the same guarantee as everything else."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:551
+#: includes/Templates/DesignSet.php:659
+msgid "What is your shipping cost?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:552
+msgid "Free above the order threshold, a flat rate below it, and no surcharge for a piece being heavy or awkward. Delivery is to the room of your choice, not to the kerb."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:556
+#: includes/Templates/DesignSet.php:664
+msgid "Can I order fabric samples?"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:557
+msgid "Up to five swatches, posted free. Colour on a screen is a promise nobody can keep, so we would much rather you held the fabric next to your floor before deciding."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:608
+msgid "Materials & Care"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:613
+msgid "Before You Order"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:645
+msgid "Solid oak, top-grain leather and recycled fabric throughout. The specification for every piece is published on its own page, down to the finish and the hardware, because a material list nobody can check is just a adjective."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:650
+msgid "Rarely. Most pieces arrive built; the few that do not come with the tool and a single sheet of instructions, and take two people about twenty minutes."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:655
+msgid "On tables, shelving and beds. Send your measurements and a quote comes back within two working days, with the same guarantee as a stock piece."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:660
+msgid "Free above the order threshold and a flat rate below it, delivered to the room you want it in rather than left at the door."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:665
+msgid "Five swatches, posted free, no order required. Screens lie about colour and we would rather you found that out before the sofa arrives."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:716
+msgid "If your question is not listed here, reach out and we will help."
+msgstr ""
+
+#: includes/Templates/DesignSet.php:717
+#: includes/Templates/LayoutSet.php:208
+#: includes/Templates/LayoutSet.php:305
+msgid "Contact Us"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:722
+msgid "Your Questions, Answered"
+msgstr ""
+
+#: includes/Templates/DesignSet.php:735
+msgid "Questions Answered"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:156
+msgid "Are your products natural or chemical-based?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:156
+msgid "Our skincare products are made mainly from natural ingredients. They are gentle on the skin and dermatologically tested."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:157
+msgid "How long will it take to see results?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:157
+msgid "Most people see a brighter, calmer complexion within two to four weeks of daily use."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:158
+msgid "Which product is best for my skin type?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:158
+msgid "Take our two-minute skin quiz and we will suggest a routine for dry, oily, combination or sensitive skin."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:159
+msgid "Which age group are your products suitable for?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:159
+msgid "Everyone from 16 upwards. Our gentle range is also safe for teenage and mature skin."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:160
+msgid "Do you test on animals?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:160
+msgid "Never. Every product is certified cruelty free and most of the range is vegan."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:165
+msgid "Do you have more questions?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:166
+msgid "Our skin experts reply within a day, with advice for your own routine."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:167
+msgid "Direct Mail"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:175
+msgid "Skincare FAQ with Contact Card"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:181
+msgid "Frequently Ask any Questions"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:182
+msgid "Rejuvenate with soothing therapies crafted to bring harmony, peace and natural balance."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:196
+msgid "Plans"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:197
+msgid "Is there a free plan available?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:197
+msgid "Yes. The free plan covers one project and three teammates, forever."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:198
+msgid "Can I invite my team members?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:198
+msgid "Absolutely. Invite teammates, assign roles and collaborate in real time from a shared workspace."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:199
+msgid "Does it integrate with other tools?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:199
+msgid "Slack, Google Drive, Notion, GitHub and more than forty others connect in a couple of clicks."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:200
+msgid "Can I upgrade or downgrade my plan anytime?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:200
+msgid "Yes. Changes apply straight away and billing is prorated to the day."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:201
+msgid "Is my project data secure?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:201
+msgid "Data is encrypted in transit and at rest, backed up daily and hosted in the region you choose."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:204
+msgid "• FAQ"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:205
+#: includes/Templates/LayoutSet.php:250
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:206
+msgid "Still have a question?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:207
+msgid "Do not worry, we are here for you. Book a free consultation with our team."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:213
+msgid "SaaS FAQ with Heading Column"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:232
+msgid "Cleaning"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:233
+msgid "What types of cleaning services do you offer?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:233
+msgid "Regular home cleaning, deep cleaning, move-in and move-out cleaning, and seasonal deep cleans."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:234
+msgid "Are your cleaning products eco-friendly?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:234
+msgid "Yes. We use plant-based products that are safe for children, pets and the planet."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:235
+msgid "How do I schedule a cleaning service?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:235
+msgid "Book online in under a minute. Pick a date, a time and the rooms you want cleaned."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:236
+msgid "Do I need to be home during the cleaning?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:236
+msgid "No. Many clients leave a key or a door code. Every cleaner is vetted and insured."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:237
+msgid "What if I am not satisfied with the cleaning?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:237
+msgid "Tell us within 24 hours and we will come back and re-clean the area for free."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:243
+msgid "Cleaning Service FAQ"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:249
+msgid "Spotless • Home solution"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:261
+msgid "App"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:262
+msgid "How does this work?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:262
+msgid "Create an account, connect your bank and the app sorts your spending into simple categories automatically."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:263
+msgid "Are there any additional fees?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:263
+msgid "No hidden fees. The basic plan is free, and Plus is one flat monthly price."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:264
+msgid "How can I get the app?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:264
+msgid "Download it from the App Store or Google Play, or use it in any browser."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:265
+msgid "What features do you offer?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:265
+msgid "Budgets, bill reminders, savings goals and shared accounts for couples and families."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:268
+msgid "Any questions? We got you."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:269
+msgid "Everything you need to know about the app, billing and your data, in plain words."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:270
+msgid "More FAQs →"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:275
+msgid "Any Questions? We Got You"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:294
+msgid "Insurance"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:295
+msgid "What types of coverage do you offer?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:295
+msgid "Liability, full coverage and comprehensive plans. Each one can be tailored to what you need."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:296
+msgid "How do I file a claim?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:296
+msgid "Report it in the app or call us 24/7. Most claims are settled within ten days."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:297
+msgid "Can I change my policy?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:297
+msgid "Yes, at any time. Changes take effect from the next day with no admin fee."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:298
+msgid "What is a deductible?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:298
+msgid "The amount you pay towards a claim before your insurance covers the rest."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:299
+msgid "How can I save on my premium?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:299
+msgid "Bundle home and car, pay yearly, or add a safe-driver discount."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:303
+msgid "Still have questions?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:304
+msgid "We are here to help you."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:312
+msgid "Find answers to your questions about our insurance coverage options."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:318
+msgid "Insurance FAQ, Editorial"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:337
+msgid "Platform"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:338
+msgid "Stay connected to your financial data"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:338
+msgid "Bank-grade encryption and industry-standard security keep your data safe and always in sync."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:339
+msgid "What makes your platform different from others?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:339
+msgid "Real-time insights, a clean interface and reports you can tailor to the way your team works."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:340
+msgid "Can I integrate the platform with my existing tools?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:340
+msgid "Yes. Connect your accounting software, payroll and banks in a few clicks."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:341
+msgid "Is there a limit to the number of users or accounts?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:341
+msgid "No. Every plan includes unlimited users and connected accounts."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:347
+msgid "Fintech FAQ with Contact Pill"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:354
+msgid "Contact us"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:366
+msgid "How can I access the team dashboard?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:366
+msgid "Sign in and choose Team from the left menu. Admins see every workspace; members see their own."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:367
+msgid "Where can I find help using the dashboard?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:367
+msgid "Open the Help menu for short guides, or start the two-minute product tour."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:368
+msgid "How do I add team members to the dashboard?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:368
+msgid "Go to Settings, then Team, and invite people by email or with a shareable link."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:369
+msgid "How can I upgrade to a higher plan?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:369
+msgid "Open Billing and pick a plan. New features are available straight away."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:370
+msgid "How can I contact the support team?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:370
+msgid "Chat with us from any page, or email support. We reply within a few hours."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:376
+msgid "CRM Getting Started FAQ"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:383
+msgid "Getting Started: Your Essential Questions Answered"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:384
+msgid "Quick answers to help you get started with the CRM effortlessly."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:397
+msgid "Studio"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:398
+msgid "What does a project cost?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:398
+msgid "Most brand and website projects start from a fixed fee agreed after a short discovery call."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:399
+msgid "How long does a project take?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:399
+msgid "Six to ten weeks from kickoff to launch, depending on scope."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:400
+msgid "Do you work with startups?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:400
+msgid "Yes. About half of our clients are early-stage teams preparing to launch or raise."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:401
+msgid "What happens after launch?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:401
+msgid "Thirty days of support are included, with monthly care plans after that."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:407
+msgid "Minimal Studio FAQ"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:413
+msgid "Questions, answered."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:424
+msgid "Process"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:425
+msgid "Discovery call"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:425
+msgid "A 30-minute call to understand your goals, audience and timeline. No cost, no commitment."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:426
+msgid "Proposal and plan"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:426
+msgid "Within three days you get a clear scope, a fixed price and a week-by-week plan."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:427
+msgid "Design and build"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:427
+msgid "Weekly check-ins and a live preview link, so you see progress as it happens."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:428
+msgid "Launch and handover"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:428
+msgid "We launch together, train your team and hand over everything you need to grow."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:434
+msgid "Our Process — Numbered Steps"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:440
+msgid "How it works"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:441
+msgid "Four steps from idea to launch"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:452
+msgid "Shop"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:453
+msgid "Which colours are in stock?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:453
+msgid "All twelve seasonal colours are in stock now. Sold-out shades come back every Friday."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:454
+msgid "Can I order a swatch first?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:454
+msgid "Yes. Pick up to five fabric swatches for free, delivered in two days."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:455
+msgid "Is the dye safe for kids?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:455
+msgid "Every colour is certified non-toxic and safe for children and sensitive skin."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:456
+msgid "Do colours fade in the wash?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:456
+msgid "Wash cold and inside out and the colour stays bright for years."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:462
+msgid "Colour Swatch FAQ"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:468
+msgid "Good questions, colourful answers"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:469
+msgid "Everything about colours, swatches and care."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:480
+msgid "Trips"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:481
+msgid "When is the best time to go?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:481
+msgid "Spring and early autumn bring warm days, fewer crowds and the best prices on flights and hotels."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:482
+msgid "What is included in the tour?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:482
+msgid "Hotels, breakfast, a local guide and all transfers. Flights can be added at checkout."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:483
+msgid "How big are the groups?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:483
+msgid "Never more than twelve travellers, so every day feels relaxed and personal."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:484
+msgid "Can I change my dates?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:484
+msgid "Free date changes up to 30 days before departure."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:490
+msgid "Travel FAQ — Expanding Panels"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:496
+msgid "Before you pack"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:497
+msgid "Tap a panel to open it."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:508
+msgid "API"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:509
+msgid "How do I get an API key?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:509
+msgid "Open the dashboard, go to Developers and create a key. Test and live keys are kept separate."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:510
+msgid "What are the rate limits?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:510
+msgid "One hundred requests per second on every paid plan, with bursts allowed."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:511
+msgid "Do you have SDKs?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:511
+msgid "Official SDKs for JavaScript, Python, PHP and Go, all open source."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:512
+msgid "Is there a sandbox?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:512
+msgid "Yes. Every account includes a free sandbox with sample data."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:518
+msgid "Developer FAQ, Dark"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:524
+msgid "Developers"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:525
+msgid "Build with confidence"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:526
+msgid "Answers for engineers integrating the API."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:539
+msgid "Subscription"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:540
+msgid "What services do you offer?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:540
+msgid "Design, development and growth marketing, bundled into one monthly subscription with no long contracts."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:541
+msgid "How can I contact customer support?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:541
+msgid "Chat with us from your dashboard or email support. Real people reply within two hours on weekdays."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:542
+msgid "How do I create an account?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:542
+msgid "Click Get started, enter your email and pick a plan. Your workspace is ready in under a minute."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:543
+msgid "How can I reset my password?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:543
+msgid "Use Forgot password on the sign-in page and follow the link we email you."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:544
+msgid "What payment methods do you accept?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:544
+msgid "All major cards, PayPal and bank transfer for annual plans."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:550
+msgid "Glass Cards on Gradient"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:557
+msgid "Everything you want to know"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:558
+msgid "Short answers to the questions we hear most."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:569
+msgid "Course"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:570
+msgid "Who is this course for?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:570
+msgid "Creators who want to turn a hobby into a paid newsletter, from zero subscribers to the first thousand."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:571
+msgid "How long do I get access?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:571
+msgid "Forever. Every future update is included at no extra cost."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:572
+msgid "Is there a community?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:572
+msgid "Yes. A private community with weekly live Q&A calls and feedback on your work."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:573
+msgid "What if it is not for me?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:573
+msgid "Ask for a refund within 30 days. No questions, no forms."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:579
+msgid "Neo-Brutalist FAQ"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:585
+msgid "Got questions? Good."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:586
+msgid "The honest answers about the course, before you join."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:597
+msgid "AI"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:598
+msgid "How does the AI writer work?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:598
+msgid "Describe what you need in a sentence. The assistant drafts it in your brand voice and you edit from there."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:599
+msgid "Is my data used to train models?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:599
+msgid "Never. Your prompts and documents stay private and are deleted when you remove them."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:600
+msgid "Which languages are supported?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:600
+msgid "More than 30 languages, with automatic detection and translation."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:601
+msgid "Can my team share prompts?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:601
+msgid "Yes. Save prompts to a shared library so everyone gets the same quality."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:607
+msgid "AI Product FAQ — Glow"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:613
+msgid "✦ AI assistant"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:614
+msgid "Questions about the AI?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:615
+msgid "How it works, what it costs and how your data is kept safe."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:626
+msgid "Store"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:627
+msgid "How fast is shipping?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:627
+msgid "Orders leave our warehouse within 24 hours and arrive in 2 to 4 working days."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:628
+msgid "Can I return an item?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:628
+msgid "Yes. Free returns within 30 days, straight from your order page."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:629
+msgid "Do you ship worldwide?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:629
+msgid "We ship to more than 60 countries with duties shown at checkout."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:630
+msgid "Is my payment secure?"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:630
+msgid "Every payment is encrypted and processed by a certified payment provider."
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:647
+msgid "Answer Card Grid"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:653
+msgid "Quick answers"
+msgstr ""
+
+#: includes/Templates/LayoutSet.php:654
+msgid "Shopping with us"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:44
+msgid "Can I cancel?"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:45
+msgid "Free up to seven days before arrival. Inside seven days it is one night, and we would rather move your dates than take it."
+msgstr ""
+
+#: includes/Templates/SectorSet.php:49
+msgid "Do you take a deposit?"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:50
+msgid "One night, taken at booking and counted against the bill. Nothing else is charged until you leave."
+msgstr ""
+
+#: includes/Templates/SectorSet.php:53
+#: includes/Templates/SectorSet.php:58
+msgid "Staying"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:54
+msgid "Is breakfast included?"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:55
+msgid "In every room but the Courtyard Double, where it is nine pounds and worth it. Served until eleven, and later at weekends."
+msgstr ""
+
+#: includes/Templates/SectorSet.php:59
+msgid "Can I bring a dog?"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:60
+msgid "In the Garden Rooms, two at most, no charge. They can be anywhere on the ground floor including the bar."
+msgstr ""
+
+#: includes/Templates/SectorSet.php:63
+msgid "Getting here"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:64
+msgid "Is there parking?"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:65
+msgid "Six spaces behind the building, free, first come. The car park on Mill Street is two minutes away and never full."
+msgstr ""
+
+#: includes/Templates/SectorSet.php:69
+msgid "The practical bits"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:70
+msgid "Everything that decides whether a stay goes smoothly, in one place rather than in the confirmation email."
+msgstr ""
+
+#: includes/Templates/SectorSet.php:73
+msgid "Check in from 15:00, out by 11:00"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:74
+msgid "Late arrival any time — tell us and the door code follows"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:75
+msgid "Luggage held before and after, no charge"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:76
+msgid "Quiet hours from 22:30"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:79
+msgid "Check availability"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:82
+msgid "Booking & Stay"
+msgstr ""
+
+#: includes/Templates/SectorSet.php:87
+msgid "Booking and your stay"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:37
+msgid "Wall Art"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:38
+msgid "How do I choose the right art size for my space?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:39
+msgid "A good rule of thumb is to choose artwork that fills 60% to 75% of available wall space. Over furniture like a sofa, aim for a width of about two-thirds the furniture's length."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:42
+msgid "Framing"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:43
+msgid "What materials and framing options are available?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:44
+msgid "We offer handcrafted solid wood frames, modern metal finishes, and gallery canvas wraps using museum-grade archival paper and UV-resistant glass."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:47
+msgid "Custom Orders"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:48
+msgid "Can I request custom sizes or personalized prints?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:49
+msgid "Yes, bespoke dimensions and custom framing are available across our collection. Simply reach out to our curation team with your room dimensions."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:52
+msgid "Care & Hanging"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:53
+msgid "How should I hang and care for my artwork?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:54
+msgid "Hang artwork at standard eye level (roughly 57 to 60 inches from floor to center). Dust gently with a soft microfiber cloth and avoid hanging in direct, harsh sunlight."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:91
+msgid "Wall Art & Decoration"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:92
+msgid "Enhance your home walls with creative artwork, framed photos, and modern decorative pieces that reflect your personality."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:93
+msgid "Explore Now"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:122
+#: includes/Templates/ShowcaseSet.php:127
+#: includes/Templates/ShowcaseSet.php:132
+msgid "Working together"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:123
+msgid "How do projects usually start?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:124
+msgid "A call, then a short written scope with a fixed price against it. Nothing begins until you have that in front of you and have said yes to it."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:128
+msgid "Who will I actually be dealing with?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:129
+msgid "The people doing the work. There is no account manager in between, which is faster and occasionally less polished."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:133
+msgid "What do you need from us?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:134
+msgid "One person who can make decisions, and content by the date we agree. Late content is the single most common reason a project slips."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:137
+#: includes/Templates/ShowcaseSet.php:142
+msgid "Scope & change"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:138
+msgid "What if we want to change something halfway?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:139
+msgid "Small things are absorbed. Anything that moves the date or the price comes back to you as a written change before it is started, never after."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:143
+msgid "Do you work with our existing team?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:144
+msgid "Often, and it usually goes well. Tell us early who owns what, so we are not quietly rebuilding something your developer already maintains."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:147
+msgid "Afterwards"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:148
+msgid "What happens when it is finished?"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:149
+msgid "You own everything, including the source. Support is available monthly but is not a condition of anything, and you can leave whenever you like."
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:154
+msgid "Services & Engagement"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:159
+msgid "How we work"
+msgstr ""
+
+#: includes/Templates/ShowcaseSet.php:160
+msgid "What a project looks like from your side of it."
+msgstr ""
+
+#: includes/Templates/Templates.php:129
+msgid "Insufficient Permissions"
+msgstr ""
+
+#: build/block.json
+msgctxt "block title"
+msgid "Awesome FAQ"
+msgstr ""
+
+#: build/block.json
+msgctxt "block description"
+msgid "Create responsive, customizable FAQ sections with ready-made templates, using a Gutenberg block or a shortcode."
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "answers"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "accordion"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "toggle"
+msgstr ""

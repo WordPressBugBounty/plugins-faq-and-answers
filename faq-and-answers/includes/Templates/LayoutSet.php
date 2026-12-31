@@ -131,7 +131,6 @@ class LayoutSet {
 			'theme'       => $theme,
 			'faqData'     => $faqs,
 			'faqIcon'     => Parts::icons($icon),
-			'maxFaqItems' => count($faqs),
 			'activeItem'  => 0,
 			'Styles'      => $styles,
 			'className'   => $skin,
@@ -367,7 +366,7 @@ class LayoutSet {
 			[__('How can I access the team dashboard?', 'faq-and-answers'), __('Sign in and choose Team from the left menu. Admins see every workspace; members see their own.', 'faq-and-answers')],
 			[__('Where can I find help using the dashboard?', 'faq-and-answers'), __('Open the Help menu for short guides, or start the two-minute product tour.', 'faq-and-answers')],
 			[__('How do I add team members to the dashboard?', 'faq-and-answers'), __('Go to Settings, then Team, and invite people by email or with a shareable link.', 'faq-and-answers')],
-			[__('How can I upgrade to a higher plan?', 'faq-and-answers'), __('Open Billing and pick a plan. New features unlock straight away.', 'faq-and-answers')],
+			[__('How can I upgrade to a higher plan?', 'faq-and-answers'), __('Open Billing and pick a plan. New features are available straight away.', 'faq-and-answers')],
 			[__('How can I contact the support team?', 'faq-and-answers'), __('Chat with us from any page, or email support. We reply within a few hours.', 'faq-and-answers')],
 		]);
 
